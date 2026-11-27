@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-This repository tracks revisions to the Chinese-language manuscript *Research on blockchain construction pathways for a trusted agricultural product supply chain* for 《安徽农学通报》. GitHub Issues are the workspace for revision tasks. The first revision is in [`journal-submission/revision-1/`](journal-submission/revision-1/) (tracked in issue #3).
+This repository tracks revisions to the Chinese-language manuscript *Research on blockchain construction pathways for a trusted agricultural product supply chain* for 《安徽农学通报》. GitHub Issues are the workspace for revision tasks. The first revision is in [`journal-submission/revision-1/`](journal-submission/revision-1/) (tracked in issue #3). The second revision is in [`journal-submission/revision-2/`](journal-submission/revision-2/) (planned in issue #5, delivered under issue #6).
 
 ## Revision brief
 
@@ -35,4 +35,5 @@ Use English for issue titles and provide a Chinese equivalent when it helps iden
 - [Revision 1](journal-submission/revision-1/) contains the revised manuscript (`revised-manuscript.docx` and `.doc`), the revision notes for the editor, the prepared figures, and the build scripts that generate the Word file from `build/content.js`. A [Markdown reading copy](markdown/revised-manuscript.md) is also available.
 - [Submitted manuscript in Markdown](markdown/submitted-manuscript.md) and [journal proof in Markdown](markdown/journal-proof.md) are reading copies. Use the originals to check pagination and layout.
 - [Revision 2 annotated manuscript](journal-submission/revision-2/editor-annotated-manuscript.docx) is the editor's returned Word file with five comments.
+- [Revision 2](journal-submission/revision-2/) contains the revised manuscript (`revised-manuscript.docx` and `.doc`), the point-by-point [response to the editor](journal-submission/revision-2/response-to-editor.md) (also as `.docx`), the figures, and the build scripts that generate the Word file from `build/content.js`. A [Markdown reading copy](markdown/revised-manuscript-2.md) is also available. Sections 1–3 and Table 1 are organized around three stages: source capture, cross-organization collaboration, and evidence retention.
 - [Published journal examples](journal-submission/formatting/published-examples/) contains 14 searchable TXT extracts. Use these to compare article structure and editorial phrasing, and consult the PDFs for visual layout.
