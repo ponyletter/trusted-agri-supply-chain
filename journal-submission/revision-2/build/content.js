@@ -33,12 +33,11 @@ const C = {
   affiliation: '（塔里木大学信息工程学院，新疆阿拉尔 843300）',
 
   abstract:
-    '农产品批次记录需要从源头采集、跨主体使用到证据调取全程保持可核验。' +
-    '本文围绕源头采集、跨主体协同和证据留存，梳理现有溯源技术及其不足，分析区块链的支撑作用，并提出可信农产品供应链的构建路径。' +
-    '现有技术中，人工填报和物联网感知存在漏录、设备故障和标签错绑等问题，各主体业务系统的批次编码和访问权限不一致，文件服务器缺少稳定的证据索引和校验依据。' +
-    '区块链可为记录校验、跨主体共享和证据登记提供支持，但现场数据质量、共享范围和原始文件留存仍需配套措施。' +
-    '据此提出源头数据采集与核验、基于Hyperledger Fabric的联盟链多主体协同和基于星际文件系统（IPFS）的链上链下融合存储，以批次标识串联各环节记录。' +
-    '该路径为框架性方案，其性能和成本有待在具体场景中验证，可为农产品质量安全追溯体系建设提供参考。',
+    "农产品批次记录需要从源头采集、跨主体使用到证据调取全程保持可核验。" +
+    "本文围绕源头采集、跨主体协同和证据留存，梳理现有溯源技术及其不足，分析区块链的支撑作用，并提出可信农产品供应链的构建路径。" +
+    "现有技术中，人工填报和物联网感知存在漏录、设备故障和标签错绑等问题，各主体业务系统的批次编码和访问权限不一致，文件服务器缺少稳定的证据索引和校验依据。" +
+    "区块链可为记录校验、跨主体共享和证据登记提供支持，但现场数据质量、共享范围和原始文件留存仍需配套措施。" +
+    "针对上述问题提出源头数据采集与核验、基于Hyperledger Fabric的联盟链多主体协同和基于星际文件系统（IPFS）的链上链下融合存储，以批次标识串联各环节记录，为农产品质量安全追溯体系建设提供参考。",
   keywords: '区块链；农产品供应链；农产品溯源；物联网；联盟链；链上链下存储',
   clc: 'F326.6',
   docCode: 'A',
@@ -47,12 +46,16 @@ const C = {
   enAuthor: 'BAI Xiaokang',
   enAffiliation: '(School of Information Engineering, Tarim University, Alar 843300, China)',
   enAbstract:
-    'Agricultural product batch records need to remain verifiable from source capture through cross-organization use to evidence retrieval. ' +
-    'Focusing on source capture, cross-organization collaboration, and evidence retention, existing traceability technologies and their shortcomings were reviewed, the supporting role of blockchain was analyzed, and construction pathways for a trusted agricultural product supply chain were proposed. ' +
-    'In existing systems, manual entry and Internet of Things (IoT) sensing are subject to omissions, device failures, and mismatched batch labels; the business systems of different organizations use inconsistent batch codes and access rights; and file servers lack stable evidence indexes and verification references. ' +
-    'Blockchain can support record validation, cross-organization sharing, and evidence registration, but on-site data quality, sharing scope, and retention of original files still require supporting measures. ' +
-    'Accordingly, source data capture and verification, multi-party collaboration on a Hyperledger Fabric consortium blockchain, and integrated on-chain and off-chain storage based on the InterPlanetary File System (IPFS) were proposed, with batch identifiers linking records across stages. ' +
-    'These pathways form a conceptual framework whose performance and cost remain to be validated in specific scenarios, and they provide a reference for building quality and safety traceability systems for agricultural products.',
+    "Agricultural product batch records need to remain verifiable from initial collection through sharing across organizations and retrieval of supporting evidence. " +
+    "This study reviews existing traceability technologies and their limitations in source data collection, cross-organizational collaboration, and evidence retention. " +
+    "It examines how blockchain can support traceability and proposes a pathway for building a trusted agricultural product supply chain. " +
+    "Records from manual entry and Internet of Things (IoT) sensing are vulnerable to omissions, device failures, and mismatched batch labels. " +
+    "Organizations use different batch codes and access rules, and file servers may lack stable indexes and a way to verify the integrity of evidence files. " +
+    "Blockchain can support record validation, cross-organizational sharing, and evidence registration. " +
+    "Additional measures are needed to verify source data, define what information can be shared, and retain original files. " +
+    "To address these issues, the proposed pathway combines source data collection and verification, multi-party collaboration on a Hyperledger Fabric consortium blockchain, and integrated on-chain and off-chain storage using the InterPlanetary File System (IPFS). " +
+    "A common batch identifier links records across stages. " +
+    "The pathway can inform the design of traceability systems for agricultural product quality and safety.",
   enKeywords:
     'blockchain; agricultural product supply chain; agricultural product traceability; Internet of Things; consortium blockchain; on-chain and off-chain storage',
 
@@ -76,7 +79,7 @@ const C = {
     { type: 'p', text:
       '农产品溯源要求每一批次的记录都能被核验。本文围绕农产品批次记录如何从源头采集、跨主体使用到证据调取全程保持可核验这一问题，' +
       '围绕源头采集、跨主体协同和证据留存，梳理现有溯源技术及其不足，分析区块链在记录校验、跨主体共享和证据登记方面的支撑作用，' +
-      '据此提出可信农产品供应链的构建路径，以期为农产品质量安全追溯体系建设提供参考。' },
+      '提出可信农产品供应链的构建路径，为农产品质量安全追溯体系建设提供参考。' },
 
     // ---------------- Section 1: existing technology and its shortcomings ----------------
     { type: 'h1', text: '1 农产品溯源的现有技术及其不足' },
@@ -131,8 +134,6 @@ const C = {
       '后续取回文件时可重新计算摘要并与链上记录比对，据此判断文件是否被替换。' +
       '将关键数据摘要上链、原始文件存入分布式存储的“链上链下—双存储”模式，已在可信检测数据存储、政府数据共享等领域得到应用[@tang2022,@zhou2023]。' +
       '但链上摘要只能用于核对文件是否与登记时一致，原始文件的留存和可用性仍依赖链下存储的管理。' },
-    { type: 'p', text:
-      '上述分析表明，区块链可为记录校验、跨主体共享和证据登记提供支持。将这些能力用于农产品溯源，需要在源头采集、跨主体协同和证据留存环节分别落实。' },
 
     // ---------------- Section 3: construction pathway ----------------
     { type: 'h1', text: '3 可信农产品供应链的构建路径' },
@@ -212,9 +213,9 @@ const C = {
       '梳理了现有溯源技术的不足和区块链的支撑作用，并提出了相应的构建路径。' +
       '现有技术中，人工填报和物联网感知难以避免漏录、设备故障和标签错绑，分散的业务系统使跨环节记录难以对应和核对，文件服务器缺少稳定的证据索引和校验依据。' +
       '区块链可为记录校验、跨主体共享和证据登记提供支持，但现场数据质量、共享范围和原始文件留存仍需配套措施。' +
-      '据此提出的源头数据采集与核验、联盟链多主体协同和链上链下融合存储措施以批次标识相互衔接，可为农产品全程可信溯源提供参考。' },
+      '提出的源头数据采集与核验、联盟链多主体协同和链上链下融合存储措施以批次标识相互衔接，可为农产品全程可信溯源提供参考。' },
     { type: 'p', text:
-      '需要指出的是，上述路径是在梳理相关研究基础上提出的框架性方案，其性能和成本仍需在具体农产品场景中验证。区块链在农业供应链的规模化应用还面临以下挑战：' +
+      '区块链在农业供应链的规模化应用还面临以下挑战：' +
       '一是共识过程会带来一定的交易延迟和计算开销，建设和维护成本相对较高，需要探索更轻量化、低成本的解决方案；' +
       '二是链上数据共享可能泄露企业商业秘密和个人隐私，如何在保障可追溯性的同时实现数据的选择性共享，仍需深入研究；' +
       '三是农业数据上链标准、接口规范和跨链协议尚不统一，容易形成新的“区块链孤岛”。' },

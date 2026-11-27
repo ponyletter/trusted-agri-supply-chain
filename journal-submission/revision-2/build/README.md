@@ -1,14 +1,12 @@
 # Build scripts (revision 2)
 
-`content.js` holds the revision 2 manuscript text. Edit the text there, then regenerate the Word and Markdown files.
+The [final submission manuscript](../revised-manuscript.docx) preserves the author’s Word edits. `content.js` mirrors its text and generates the Markdown reading copy. The Word builder can generate an editable draft from the same text.
 
 ```bash
 # docx@9 is the only dependency; install it outside the repository
 npm install --prefix /path/to/deps docx@9.5.1
 NODE_PATH=/path/to/deps/node_modules node build-manuscript.js ../revised-manuscript.docx
 node to-markdown.js ../../../markdown/revised-manuscript-2.md
-# legacy .doc copy (LibreOffice)
-soffice --headless --convert-to doc --outdir .. ../revised-manuscript.docx
 # response to the editor (pandoc, then rows set not to break across pages)
 python3 response-to-docx.py ../response-to-editor.md ../response-to-editor.docx
 ```
