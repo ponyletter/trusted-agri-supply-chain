@@ -34,14 +34,11 @@ const C = {
 
   abstract:
     '农产品批次记录需要从源头采集、跨主体使用到证据调取全程保持可核验。' +
-    '本文按源头采集、跨主体协同和证据留存3个环节，梳理现有溯源技术及其不足，分析区块链的支撑作用，并提出可信农产品供应链的构建路径。' +
-    '现有技术中，人工填报和物联网感知存在漏录、设备故障和标签错绑等问题，各主体业务系统的批次编码、字段和访问权限不一致，文件服务器缺少稳定的证据索引和校验依据。' +
-    '区块链的交易校验和可核验的历史记录有助于检查记录提交规则及其后续变动，分布式账本使授权主体能够核对同一批次的关键事件，账本登记的证据索引和文件摘要可为核对原始文件提供依据；' +
-    '但现场数据质量、共享范围和原始文件留存仍需配套措施。' +
-    '据此提出3项构建措施：一是源头数据采集与核验，登记设备、关联批次、校验关键字段并复核异常；' +
-    '二是联盟链多主体协同，基于Hyperledger Fabric统一批次标识，明确成员准入及提交、查询权限；' +
-    '三是链上链下融合存储，链上登记关键事件、内容标识和文件摘要，原始文件存于星际文件系统（IPFS）并开展备份和可用性检查。' +
-    '该路径可为农产品质量安全追溯体系建设提供参考。',
+    '本文围绕源头采集、跨主体协同和证据留存，梳理现有溯源技术及其不足，分析区块链的支撑作用，并提出可信农产品供应链的构建路径。' +
+    '现有技术中，人工填报和物联网感知存在漏录、设备故障和标签错绑等问题，各主体业务系统的批次编码和访问权限不一致，文件服务器缺少稳定的证据索引和校验依据。' +
+    '区块链可为记录校验、跨主体共享和证据登记提供支持，但现场数据质量、共享范围和原始文件留存仍需配套措施。' +
+    '据此提出源头数据采集与核验、基于Hyperledger Fabric的联盟链多主体协同和基于星际文件系统（IPFS）的链上链下融合存储，以批次标识串联各环节记录。' +
+    '该路径为框架性方案，其性能和成本有待在具体场景中验证，可为农产品质量安全追溯体系建设提供参考。',
   keywords: '区块链；农产品供应链；农产品溯源；物联网；联盟链；链上链下存储',
   clc: 'F326.6',
   docCode: 'A',
@@ -51,17 +48,11 @@ const C = {
   enAffiliation: '(School of Information Engineering, Tarim University, Alar 843300, China)',
   enAbstract:
     'Agricultural product batch records need to remain verifiable from source capture through cross-organization use to evidence retrieval. ' +
-    'Existing traceability technologies and their shortcomings were reviewed in three stages: source capture, cross-organization collaboration, and evidence retention. ' +
-    'The supporting role of blockchain in each stage was analyzed, and construction pathways for a trusted agricultural product supply chain were proposed. ' +
-    'In existing systems, manual entry and Internet of Things (IoT) sensing are subject to omissions, device failures, and mismatched batch labels; the business systems of different organizations use inconsistent batch codes, fields, and access rights; and file servers lack stable evidence indexes and verification references. ' +
-    'Transaction validation and a verifiable record history help check submission rules and later changes to records. ' +
-    'Distributed ledgers allow authorized organizations to verify key events of the same batch, and evidence indexes and file digests registered on the ledger provide a basis for checking original files. ' +
-    'However, on-site data quality, sharing scope, and retention of original files still require supporting measures. ' +
-    'Accordingly, three measures were proposed. ' +
-    'Source data capture and verification registers devices, links records to batches, validates key fields, and reviews exceptions. ' +
-    'Multi-party collaboration on a Hyperledger Fabric consortium blockchain unifies batch identifiers and defines membership as well as submission and query rights. ' +
-    'Integrated on-chain and off-chain storage records key events, content identifiers, and file digests on-chain, while original files are stored in the InterPlanetary File System (IPFS) with backups and availability checks. ' +
-    'These pathways provide a reference for building quality and safety traceability systems for agricultural products.',
+    'Focusing on source capture, cross-organization collaboration, and evidence retention, existing traceability technologies and their shortcomings were reviewed, the supporting role of blockchain was analyzed, and construction pathways for a trusted agricultural product supply chain were proposed. ' +
+    'In existing systems, manual entry and Internet of Things (IoT) sensing are subject to omissions, device failures, and mismatched batch labels; the business systems of different organizations use inconsistent batch codes and access rights; and file servers lack stable evidence indexes and verification references. ' +
+    'Blockchain can support record validation, cross-organization sharing, and evidence registration, but on-site data quality, sharing scope, and retention of original files still require supporting measures. ' +
+    'Accordingly, source data capture and verification, multi-party collaboration on a Hyperledger Fabric consortium blockchain, and integrated on-chain and off-chain storage based on the InterPlanetary File System (IPFS) were proposed, with batch identifiers linking records across stages. ' +
+    'These pathways form a conceptual framework whose performance and cost remain to be validated in specific scenarios, and they provide a reference for building quality and safety traceability systems for agricultural products.',
   enKeywords:
     'blockchain; agricultural product supply chain; agricultural product traceability; Internet of Things; consortium blockchain; on-chain and off-chain storage',
 
@@ -84,16 +75,16 @@ const C = {
       '这些研究验证了区块链在农产品溯源中的应用潜力，但多偏向具体系统实现或案例分析，较少按溯源环节梳理现有技术的不足、区块链可改进的问题以及仍需配套的措施。' },
     { type: 'p', text:
       '农产品溯源要求每一批次的记录都能被核验。本文围绕农产品批次记录如何从源头采集、跨主体使用到证据调取全程保持可核验这一问题，' +
-      '按源头采集、跨主体协同和证据留存3个环节，梳理现有溯源技术及其不足，分析区块链在记录校验、跨主体共享和证据登记方面的支撑作用，' +
+      '围绕源头采集、跨主体协同和证据留存，梳理现有溯源技术及其不足，分析区块链在记录校验、跨主体共享和证据登记方面的支撑作用，' +
       '据此提出可信农产品供应链的构建路径，以期为农产品质量安全追溯体系建设提供参考。' },
 
     // ---------------- Section 1: existing technology and its shortcomings ----------------
     { type: 'h1', text: '1 农产品溯源的现有技术及其不足' },
     { type: 'p', text:
-      '农产品批次记录从产生到被查询，依次经过源头采集、跨主体协同和证据留存3个环节。下面按此顺序说明各环节常用的技术及其不足。' },
+      '农产品批次记录从产生到被查询，依次经过源头采集、跨主体协同和证据留存环节，各环节采用的技术及其不足如下。' },
     { type: 'h2', text: '1.1 源头采集' },
     { type: 'p', text:
-      '种植、施肥、用药、仓储和运输等环节的溯源信息主要通过人工填报和物联网感知2种方式采集。' +
+      '种植、施肥、用药、仓储和运输等环节的溯源信息主要通过人工填报和物联网感知采集。' +
       '人工填报依赖操作人员现场记录或事后补录，容易出现漏录、误填以及记录与实物批次错配。' +
       '物联网通过传感器、射频识别（Radio frequency identification，RFID）标签、全球定位系统和摄像头等装置，' +
       '自动采集种植环境、仓储条件和冷链运输过程中的温度、湿度、位置等数据，可减少人工转录[@han2025]。' +
@@ -118,15 +109,14 @@ const C = {
       '账本由参与节点按协议共同维护，节点之间通过P2P网络直接通信，网络结构和传输协议影响系统的可扩展性与交易确认速度[@si2024,@ni2024]。' +
       '区块通过哈希值前后关联，交易经共识和验证后写入账本；智能合约是部署在链上的程序，可按参与方约定的规则处理交易。' +
       '按参与方式，区块链可分为公有链、联盟链和私有链。公有链通常允许开放参与，公开可见的数据难以满足商业信息的分级共享要求；' +
-      '联盟链只允许经过许可的组织加入，在权限控制和隐私保护方面更适合由企业和监管部门共同参与的供应链场景，代表性平台有Hyperledger Fabric、FISCO BCOS和ChainMaker等。' +
-      '下面按第1节的顺序，说明区块链在各环节的支撑作用及其适用条件。' },
+      '联盟链只允许经过许可的组织加入，在权限控制和隐私保护方面更适合由企业和监管部门共同参与的供应链场景，代表性平台有Hyperledger Fabric、FISCO BCOS和ChainMaker等。' },
     { type: 'h2', text: '2.1 源头采集' },
     { type: 'p', text:
-      '区块链节点在写入交易前，会验证提交者的签名并执行智能合约规定的校验规则。' +
-      '将溯源规则写入智能合约后，可在记录提交时检查提交者权限、批次标识、必填字段以及前序环节记录是否齐全，不符合规则的记录不能写入账本。' +
+      '以Hyperledger Fabric为例，背书节点先核验交易提案的格式、提交者签名及其写入权限，再执行智能合约生成交易结果；' +
+      '节点提交区块前还会验证背书策略和数据版本，只有验证有效的交易才会更新账本状态。' +
+      '将溯源规则写入智能合约后，可在记录提交时检查批次标识、必填字段以及前序环节记录是否齐全。' +
       '记录写入后，区块的哈希关联和多节点保存使单方改动的历史记录与其他节点保存的记录不一致，改动能够被发现，从而为事后追溯提供可核验的历史记录。' +
-      '但交易校验只能检查记录是否符合提交规则，不能判断记录是否与现场实际一致；错误数据一旦通过校验，区块链会将其完整保存下来。' +
-      '因此，源头数据的质量仍取决于上链前的采集与核验。' },
+      '但交易校验只能检查记录是否符合提交规则，不能判断记录是否与现场实际一致；错误数据一旦通过校验，区块链会将其完整保存下来。' },
     { type: 'h2', text: '2.2 跨主体协同' },
     { type: 'p', text:
       '分布式账本由参与同一账本的节点共同维护，获得授权的参与方可通过应用提交或查询记录[@jin2022]。' +
@@ -140,15 +130,15 @@ const C = {
       '较为可行的做法是在账本中登记证据文件的索引和摘要，原始文件存放在链下。文件摘要随交易写入账本后难以被单方改动，' +
       '后续取回文件时可重新计算摘要并与链上记录比对，据此判断文件是否被替换。' +
       '将关键数据摘要上链、原始文件存入分布式存储的“链上链下—双存储”模式，已在可信检测数据存储、政府数据共享等领域得到应用[@tang2022,@zhou2023]。' +
-      '但账本只能证明文件是否与登记时一致，原始文件的留存和可用性仍依赖链下存储的管理。' },
+      '但链上摘要只能用于核对文件是否与登记时一致，原始文件的留存和可用性仍依赖链下存储的管理。' },
     { type: 'p', text:
-      '上述分析表明，区块链可为记录校验、跨主体共享和证据登记提供支持。将这些能力用于农产品溯源，需要在源头采集、跨主体协同和证据留存3个环节分别落实。' },
+      '上述分析表明，区块链可为记录校验、跨主体共享和证据登记提供支持。将这些能力用于农产品溯源，需要在源头采集、跨主体协同和证据留存环节分别落实。' },
 
     // ---------------- Section 3: construction pathway ----------------
     { type: 'h1', text: '3 可信农产品供应链的构建路径' },
     { type: 'p', text:
-      '可信农产品供应链以批次标识串联各环节记录，围绕源头采集、跨主体协同和证据留存3个环节，' +
-      '提出源头数据采集与核验、联盟链多主体协同和链上链下融合存储3项构建措施。' +
+      '可信农产品供应链以批次标识串联各环节记录，针对源头采集、跨主体协同和证据留存中的问题，' +
+      '分别提出源头数据采集与核验、联盟链多主体协同和链上链下融合存储措施。' +
       '各环节的现有不足、区块链的支撑作用与构建措施的对应关系见表1，整体流程见图1。' },
     { type: 'table', key: 'tab1', caption: '表1 农产品溯源各环节的现有不足、区块链支撑作用与构建措施',
       enCaption: 'Table 1 Shortcomings of existing technology, supporting role of blockchain, and construction measures at each traceability stage',
@@ -159,15 +149,15 @@ const C = {
         ['源头采集',
           '人工填报、传感器和批次标签可采集数据；漏录、设备故障和标签错绑会影响原始记录',
           '交易校验和可核验的历史记录有助于检查提交规则及记录变动；现场数据质量取决于上链前的采集与核验',
-          '3.1 源头数据采集与核验：登记设备，关联批次，校验关键字段，复核异常并记录处理结果'],
+          '源头数据采集与核验：登记设备，关联批次，校验关键字段，复核异常并记录处理结果'],
         ['跨主体协同',
           '各主体通过业务系统管理本环节记录；批次编码、字段和访问权限差异使跨环节记录难以对应和核对',
           '分布式账本使授权主体能够核对同一批次的关键事件；共享范围和记录责任由参与方约定',
-          '3.2 联盟链多主体协同：统一批次标识，明确成员准入及提交、查询权限，按Fabric背书、排序、验证流程处理关键记录'],
+          '联盟链多主体协同：统一批次标识，明确成员准入及提交、查询权限，按Fabric背书、排序、验证流程处理关键记录'],
         ['证据留存',
           '文件服务器便于保存图片、报告和视频；缺少稳定索引、校验依据和留存管理时，难以核对原始证据',
           '账本可登记证据索引和文件摘要，为后续核对提供依据；原始文件的留存和可用性依赖链下管理',
-          '3.3 链上链下融合存储：链上登记批次、关键事件、内容标识和文件摘要，链下保存原件并开展备份和可用性检查'],
+          '链上链下融合存储：链上登记批次、关键事件、内容标识和文件摘要，链下保存原件并开展备份和可用性检查'],
       ] },
     { type: 'p', text:
       '如图1所示，种植主体、物流中心、加工企业、终端零售商和终端消费者之间同时存在物流和信息流，冷链物流运输贯穿各环节。' +
@@ -175,14 +165,13 @@ const C = {
       '加工企业记录清洗烘干、质量检测、加工分级和分拣包装等加工生产数据；终端零售商记录销售时间、人员地点、销售价格和销售库存等零售销售数据；' +
       '冷链物流运输环节记录承运方信息、运输车辆、运输路径和温湿度实时监控数据；终端消费者查询时形成消费查询数据。' +
       '各环节的关键批次事件经溯源链码校验后写入联盟链，相邻环节可按批次标识开展外部溯源，涉及个人身份和价格的明细由受控业务系统保存。' +
-      '政府监管机构、消费者溯源终端、供应链参与方、质检部门、科研机构与高校以及企业按各自权限查询链上信息。' +
-      '在这一流程中，3.1节的措施用于核验进入溯源链码前的记录，3.2节明确各主体提交与查询记录的规则，3.3节管理随批次记录产生的证据文件。' },
+      '政府监管机构、消费者溯源终端、供应链参与方、质检部门、科研机构与高校以及企业按各自权限查询链上信息。' },
     { type: 'fig', key: 'fig1', caption: '图1 农产品供应链溯源流程' },
     { type: 'h2', text: '3.1 源头数据采集与核验' },
     { type: 'p', text:
       '源头记录一旦出错，后续环节会沿用错误记录，链上校验也难以发现。' +
       '为此，可在农田、仓库和冷链车等关键场景部署传感器、RFID标签和摄像头等物联网设备，自动采集环境参数、地理位置和操作过程等信息，减少人工转录[@han2025]。' +
-      '在此基础上，从4个方面开展源头核验：一是登记设备，为每台设备分配唯一标识，登记其所属主体和安装位置，采集记录附带设备标识和采集时间，由设备或边缘网关签名后提交；' +
+      '在此基础上开展源头核验：一是登记设备，为每台设备分配唯一标识，登记其所属主体和安装位置，采集记录附带设备标识和采集时间，由设备或边缘网关签名后提交；' +
       '二是关联批次，将采集记录与农产品批次标识绑定，标签更换或批次拆分、合并时同步登记新旧标识的对应关系；' +
       '三是校验关键字段，由网关或溯源链码核验设备身份和提交主体权限，检查字段完整性、取值范围、批次关联关系和时间顺序；' +
       '四是复核异常，对缺失、超出阈值或相互矛盾的记录进行标记，交由责任主体复核，并将处理结果与原记录一并登记。' },
@@ -219,11 +208,11 @@ const C = {
     // ---------------- Section 4 ----------------
     { type: 'h1', text: '4 结语与展望' },
     { type: 'p', text:
-      '本文围绕农产品批次记录如何从源头采集、跨主体使用到证据调取全程保持可核验这一问题，按源头采集、跨主体协同和证据留存3个环节，' +
+      '本文围绕农产品批次记录如何从源头采集、跨主体使用到证据调取全程保持可核验这一问题，从源头采集、跨主体协同和证据留存入手，' +
       '梳理了现有溯源技术的不足和区块链的支撑作用，并提出了相应的构建路径。' +
       '现有技术中，人工填报和物联网感知难以避免漏录、设备故障和标签错绑，分散的业务系统使跨环节记录难以对应和核对，文件服务器缺少稳定的证据索引和校验依据。' +
       '区块链可为记录校验、跨主体共享和证据登记提供支持，但现场数据质量、共享范围和原始文件留存仍需配套措施。' +
-      '据此提出的源头数据采集与核验、联盟链多主体协同和链上链下融合存储3项措施，以批次标识相互衔接，可为农产品全程可信溯源提供参考。' },
+      '据此提出的源头数据采集与核验、联盟链多主体协同和链上链下融合存储措施以批次标识相互衔接，可为农产品全程可信溯源提供参考。' },
     { type: 'p', text:
       '需要指出的是，上述路径是在梳理相关研究基础上提出的框架性方案，其性能和成本仍需在具体农产品场景中验证。区块链在农业供应链的规模化应用还面临以下挑战：' +
       '一是共识过程会带来一定的交易延迟和计算开销，建设和维护成本相对较高，需要探索更轻量化、低成本的解决方案；' +

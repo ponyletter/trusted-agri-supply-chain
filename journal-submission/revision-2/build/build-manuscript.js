@@ -89,6 +89,8 @@ function figure(block) {
 }
 
 // Three-line table (三线表): thick top and bottom rules, thin rule under the header, no verticals.
+// Rows cannot split across pages, and every row but the last keeps with the next, so the caption and
+// the whole table stay on one page.
 function table(block) {
   const widths = block.widths || [2400, 2500, 2050, 2800]; // sums to TABLE_W
   const ALIGN = { center: AlignmentType.CENTER, left: AlignmentType.LEFT };
@@ -110,11 +112,14 @@ function table(block) {
       children: [new TextRun({ text, font: isHeader ? HEI : SONG, size: SZ.xiaowu })],
       alignment: isHeader ? AlignmentType.CENTER : bodyAlign(i),
       spacing: { ...LINE_1, before: 0, after: 0 },
+      keepNext: !isLast,
+      keepLines: true,
     })],
   });
   const rows = [
-    new TableRow({ tableHeader: true, children: block.header.map((t, i) => cell(t, i, true, false)) }),
+    new TableRow({ tableHeader: true, cantSplit: true, children: block.header.map((t, i) => cell(t, i, true, false)) }),
     ...block.rows.map((r, ri) => new TableRow({
+      cantSplit: true,
       children: r.map((t, i) => cell(t, i, false, ri === block.rows.length - 1)),
     })),
   ];
