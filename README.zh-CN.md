@@ -34,3 +34,5 @@ Issue 标题以英文为主，可附中文原文方便定位。每条 Issue 写�
 - [硕士论文资料](thesis-materials/)包含硕士论文 Word 和配图，[replacement-figures](thesis-materials/replacement-figures/) 中存放两张拟替换的最新版图片。
 - [第1轮修改稿](journal-submission/revision-1/)包含修改稿 Word（`revised-manuscript.docx` 与 `.doc`）、修改说明、处理后的图片，以及由 `build/content.js` 生成 Word 的脚本；另有[修改稿 Markdown 阅读副本](markdown/revised-manuscript.md)。
 - [原投稿稿 Markdown](markdown/submitted-manuscript.md)和[期刊校样 Markdown](markdown/journal-proof.md)供查阅和复制，分页与排版以原文件为准。
+- [第2轮编辑批注稿](journal-submission/revision-2/editor-annotated-manuscript.docx)保留编辑返回的 Word 原件及其中的 5 条批注。
+- [已发表样文 TXT](journal-submission/formatting/published-examples/)收录 14 篇《安徽农学通报》样文，可检索文章结构与表述；版式以 PDF 原页为准。

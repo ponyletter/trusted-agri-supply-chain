@@ -1,0 +1,540 @@
+===== PDF Page 1 =====
+
+安徽农学通报 2023 年 19 期林业科学
+毛竹 林扩张对土壤生物群落结构的影响
+马 毅 1 季新良 1 邹冰影 2 薛杨杨 2 王意锟 2*
+（1 钱江源—百山祖国家公园龙泉保护中心，浙江龙泉 323700；
+2 丽水学院，浙江丽水 323000）
+摘要 毛竹作为大型克隆 性植物，具有生理整合、形态可塑等克隆特性 ，有着很强的扩张性 ，可侵入邻域生
+态群落，并使被入侵生态系统内其他植物逐渐退出群落 ，威胁生态系统的稳定性 。本文总结了毛竹在扩张过程
+中对受侵生态系统内土壤生物（土壤微生物、土壤动物等）群落结构与多样性产生的影响 ，以及毛竹扩张后的植
+被演替、地表凋落物状况、土壤环境特征与土壤生物群落结构多样性之间的关系，为毛竹林扩张的生态化控制与
+生态风险评估等研究提供参考，维护生态系统内生物多样性等生态服务功能的稳定与平衡。
+关键词 毛竹；扩张；植被演替；地表凋落物；土壤微生物；土壤动物
+中图分类号 S714 文献标识码 A
+文章编号 1007-7731（2023）19-0064-07
+The effect of Phyllostachys edulis forest expansion on soil biological community structure
+MA Yi1 JI Xinliang1 ZOU Bingying2 XUE Yangyang2 WANG Yikun2*
+(1Longquan Protection Center of Qianjiangyuan-Baishanzu National Park , Longquan 323700, China;
+2Lishui College, Lishui 323000, China)
+Abstract Through clonal characteristics including physiological integration and morphological plasticity ,
+Phyllostachys edulis as a large clonal plant can invade the neighborhood ecological community , make other plants
+disappear from the community gradually in the invaded ecosystem , and threat the stability of the ecosystem . The aim of
+this review is to summarize the effect of Phyllostachys edulis expansion on soil biological community structure , and the
+relationship between vegetation succession , floor litter , soil environmental characteristics and soil biological community
+structure diversity after expansion of Phyllostachys edulis , which can be a reference to the research of ecological control
+and ecological risk assessment of Phyllostachys edulis expansion, and maintain the stability and balance of ecological
+service functions in the ecosystem .
+Keywords Phyllostachys edulis; expansion; vegetation succession; floor litter; soil microorganism; soil fauna
+毛竹是一种分布范围广、面积大、开发利用程度
+较高的竹种 。毛竹作为大型克隆性植物 ，具有生理
+整合、形态可塑等克隆生物学特性，有着很强的扩张
+性[1-2]。毛竹地下茎横向生长 ，从竹林边缘向邻近生
+态系统地下渗透并发出新竹 ，新竹初期生长所需营
+养主要依赖鞭根系统的克隆整合 [3-4]，很大程度上不
+受光环境的影响 。因此，新竹对荫蔽环境具有耐受
+性，能够在邻近生态系统内生长存活，且随着入侵毛
+竹增多，竞争资源与空间，使被入侵系统内其他植物
+逐渐退出群落 ，这在一定程度上威胁到森林生态系
+统的稳定性 [5]。土壤生物（土壤微生物 、土壤动物
+等）是土壤生态系统中的主要组成部分，土壤生物多
+样性有利于维持土壤生态系统的功能稳定 ，在土壤
+有机质积累与周转、养分固定与转化、土壤物理性状
+基金项目 丽水市公益性技术应用研究项目（2022GYX19） ；浙江省大学生创新训练项目（S202210352057，S202310352052） ；
+龙泉市科技计划项目（2021KJZC-002） ；钱江源-百山祖国家公园龙泉保护中心项目（竹林多样性修复） 。
+作者简介 马毅（1973—） ，男，浙江龙泉人，工程师，从事森林生态学研究。
+*通信作者
+收稿日期 2023-07-21
+-- 64
+
+===== PDF Page 2 =====
+
+改良等土壤生态功能中发挥着重要作用 [6-7]。毛竹
+在扩张过程中改变了生态系统原有的林分结构和地
+下根系分布格局 ，进而影响了土壤生物的群落结构
+和多样性 [8]。本文综述了毛竹扩张后的植被演替 、
+地表凋落物分解 、土壤理化性状的变化对土壤生物
+群落结构的影响 ，以期为毛竹林扩张后生态化控制
+及林地生态服务功能维持的研究提供参考。
+1 毛竹林扩张对土壤微生物群落的影响
+1.1 植被演替与植被类型的影响
+植物在生态系统的物质循环和能量流动中发挥
+着重要作用。毛竹林扩张会改变原有生态系统的植
+被组成结构和群落演替进程 ，进而影响林地土壤生
+态过程以及参与这些过程的土壤微生物。毛竹扩张
+进入杉木林并形成混交林后 ，灌木层的物种丰富度
+有所降低。草本层植被多样性指标减小 [9]。王秀云
+等[10]也发现，毛竹扩张导致次生常绿阔叶林群落组
+成和结构简化 、物种多样性下降 。土壤微生物群落
+结构很大程度上受到植物丰富度和多样性的影响 ，
+植物物种多样性增加会提高初级生产力 ，增加土壤
+碳输入，从而使土壤微生物的群落结构和物种多样
+性发生变化 [11]。但也有研究发现 ，毛竹扩张后的竹
+阔混交林地上植被的丰富度高于毛竹纯林和阔叶
+林，而土壤中细菌的丰富度低于相邻的毛竹和阔叶
+林[12]。这是因为毛竹扩张过程中一些土壤细菌活动
+对土壤环境和输入碳源的变化暂时不能适应。森林
+生态系统较高的异质性和地下生态过程响应的滞后
+性，使得土壤微生物对植物多样性组成的响应往往
+需要较长时间才能显现 ，特别是森林生态系统演替
+初期，各类群微生物往往不会表现出对植物多样性
+的明显响应[13]。
+毛竹林扩张过程中 ，林分内不同的植被类型对
+土壤微生物的群落结构及多样性特征的影响存在差
+异。何森[14]发现毛竹林的根际碳周转细菌的群落多
+样性高于阔叶林 ，且毛竹林在扩张过程中会使这类
+细菌的群落结构发生演替，而李伟成等[15]则发现，与
+常绿针叶林、竹针混交林相比，纯毛竹林地的细菌物
+种多样性和菌群均匀度相对较低 ，但扩张过程中会
+出现特有的土壤细菌菌群，这些菌群具有指示作用，
+可反映植被群落的更替过程及其功能群的变化。土
+壤微生物的多样性在毛竹向不同植被类型林分扩张
+的过程中出现不同的响应 ，这可能与植被碳源差异
+有关，当毛竹林土壤碳源较其他林分丰富，则土壤微
+生物类群也会更丰富[12]。
+1.2 地表凋落物的影响
+凋落物是生态系统内由生物组分产生并归还到
+地面，作为分解者的物质和能量来源，借以维持生态
+系统功能的所有有机物的总称。凋落物分解可以改
+善土壤结构，增强土壤固碳能力，促进土壤碳氮养分
+周转[16-18]。竹林扩张会使邻域生态系统地表凋落物
+的类型、质量及输入量等发生改变，从而直接或间接
+影响土壤微生物的群落结构[19-20]。
+1.2.1 直接影响 毛竹林扩张后形成的林地内凋
+落物的类型往往发生改变 ，凋落物质量（木质素、纤
+维素、养分含量等物质组成）也会有所不同。而凋落
+物质量会直接影响到土壤微生物的功能与结构 ，使
+其 代 谢 活 动 以 及 生 物 量 表 现 出 不 同 程 度 的
+改变[21-22]。
+土壤真菌在分解凋落物木质素和纤维素的过程
+中起着重要作用 ，凋落物中的木质素含量与真菌生
+物量呈显著正相关 ，而细菌主要与纤维素的分解有
+关[23-24]。凋落物木质素和纤维素含量的差异会使得
+土壤微生物对土壤养分循环的相对贡献发生改变 。
+与阔叶林凋落物相比 ，毛竹凋落物的纤维素含量低
+而木质素含量高 ，毛竹凋落物进入阔叶林后使得土
+壤真菌群落对土壤净氨化速率的相对贡献明显增
+加[25]。但也有研究认为凋落物的 C/N，木质素 /N 比
+值作为凋落物质量指标 ，并不能很好地指示群落组
+成、养分循环等土壤微生物学过程，而凋落物的有机
+碳化学组分可更精细地区分凋落物的质量差异 [26]。
+烷基碳比例较低的毛竹凋落物进入杉木林后 ，短期
+（3 年）内林地土壤总微生物及放线菌 、革兰氏阳性
+和阴性细菌生物量均未有明显变化 ，而烷基碳比例
+较高的桉树等阔叶树凋落物则可以使杉木林地土壤
+微生物作出迅速响应。
+1.2.2 间接影响 凋落物分解过程中为土壤提供
+碳源与养分，改变土壤的理化性状，进而对土壤微生
+马 毅等：毛竹林扩张对土壤生物群落结构的影响
+-- 65
+
+===== PDF Page 3 =====
+
+安徽农学通报 2023 年 19 期林业科学
+物群落产生间接影响 。凋落物输入林地后 ，土壤中
+可溶性有机碳 、矿质态氮等含量变化是影响微生物
+群落结构的主要因素 [27]。王越等[28]发现，凋落物添
+加会显著提高土壤有机质、速效钾和碱解氮含量，有
+机质、全氮、全钾、速效钾与土壤细菌丰度呈正相关，
+且促进土壤细菌增殖的幅度因凋落物类型而异 ，细
+菌丰度提升幅度与毛竹凋落物量呈正比 ，与阔叶凋
+落物量则呈反比 。也有研究认为 ，毛竹凋落物进入
+阔叶林土壤后，会导致土壤微生物多样性下降，土壤
+微生物群落趋于简单化[29]。
+1.3 土壤性状的影响
+1.3.1 土壤 pH 毛竹扩张会使受侵林地的土壤
+pH 发生改变 ，而 pH 是影响土壤微生物群落结构的
+关键性因素之一。Umemura 等[30]对毛竹入侵日本扁
+柏形成的混交林分进行调查，发现混交林土壤 pH 显
+著高于未被入侵的森林 ，这是由于毛竹凋落物中盐
+基离子含量较高，随扩张年限的增加，毛竹凋落物在
+分解过程中不断释放盐基离子 ，使得土壤的 pH 提
+高。Li 等[31]也发现毛竹入侵阔叶林后形成的混交林
+的土壤 pH 远高于未被侵入的森林。
+研究发现，竹林土壤 pH 变化对土壤细菌和真菌
+群落多样性均有显著影响 ，pH 与细菌厚壁菌门相对
+丰度呈显著正相关 ，而与绿弯菌门相对丰度显著负
+相关；真菌对 pH 变化的敏感性不如细菌，但 pH 与子
+囊菌门相对丰度呈显著正相关 [32]。王楠等[33]调查酸
+雨对毛竹入侵后的竹阔混交林土壤细菌群落影响时
+发现，酸雨显著降低了细菌群落的 OTUs 数量、Chao1
+和 Ace 指数。随着酸雨强度的增加 ，土壤细菌中的
+酸杆菌门和绿弯菌门相对丰度明显提高 。马元丹
+等[34]研究发现酸雨会延缓毛竹凋落分解的速率 ，而
+酸雨对土壤生物群落分解活性的抑制作用是导致分
+解速率减慢主要原因。
+1.3.2 土壤有机碳 土壤微生物是土壤有机碳分
+解的主要驱动因素，参与土壤有机碳的转化，产生能
+量与养分 。池鑫晨等[35]发现，毛竹入侵后原有林分
+水溶性有机碳不断被消耗 ，土壤活性有机碳含量与
+土壤微生物生物量碳下降 ，最终导致整个林地土壤
+总碳库降低。马鑫茹等[36]也发现在阔叶林向毛竹林
+演替过程中土壤有机碳含量下降 ，不仅土壤微生物
+多样性和丰富度显著降低 ，微生物群落结构也发生
+了变化，毛竹林土壤真菌、放线菌和革兰氏阴性菌含
+量均低于阔叶林和竹阔混交林。毛竹扩张后土壤有
+机碳含量的降低可能和毛竹林较低的养分归还率有
+关[37-38]。也有研究认为毛竹林土壤有机碳活性程度
+高，土壤中有机碳向微生物生物量碳转化的速率快、
+碳矿化能力强 ，使得林地土壤有机质更容易被土壤
+微生物分解 [39]。与种植阔叶树种的土壤相比 ，种植
+毛竹的土壤中有着更高比例的真菌数量 ，酵母菌科
+等真菌相对丰度较高 ，能利用丰富的碳源并协同霉
+菌和细菌降解有机质 。此外，毛竹扩张后林地土壤
+有机碳含量及土壤微生物群落结构会随着时间的变
+化而发生改变。赵天心等[40]发现毛竹入侵杂灌阔叶
+林形成纯林后 ，短期内（5 年）可通过毛竹根系分泌
+物及凋落物分解增加土壤有机碳 ，促进土壤细菌增
+殖，随后（12～20 年）土壤有机碳含量和土壤细菌数
+量均有所降低 ，而 50 年后土壤有机碳含量和土壤细
+菌 群 落 又 表 现 出 向 毛 竹 入 侵 之 前 的 状 态 恢 复 的
+趋势。
+1.3.3 土壤养分 土壤养分状况是影响土壤微
+生物群落变化的重要因子 。Guo 等[41]发现毛竹林中
+厌氧菌丰度明显高于阔叶林和竹阔混交林 ，而厌氧
+菌数量与林地土壤总磷含量的增加呈负相关 。王
+雪芹等[42]也发现毛竹生长消耗土壤碳氮后 ，土壤中
+细菌含量明显减少 。土壤微生物多样性对林地土
+壤养分状况的响应过程中 ，还会受到土壤化感物
+质、土壤酸碱性等其他因素的影响 。研究发现 ，随
+着毛竹向日本柳杉林的入侵 ，尽管林地土壤碳 、氮
+含量明显降低 ，但土壤细菌的多样性反而提高 ，这
+可能与入侵过程中土壤 pH 提高以及毛竹带入林地
+的酚类化感物质有关 [43]。而杆菌门等适宜富营养
+环境的细菌则受土壤有机质 、全氮等养分的影响更
+大，在林下植被丰富 、土壤养分充足的日本柳杉林
+内丰度更高 。
+林地土壤养分循环过程与土壤真菌和细菌群
+落特征密切相关 [44-45]。毛竹林中的氨氧化微生物
+（氨氧化细菌和氨氧化古菌等 ）参与土壤氮循环 [46]，
+-- 66
+
+===== PDF Page 4 =====
+
+而黄杆菌 、芽孢杆菌和寡养单胞菌也在毛竹对 N 元
+素的吸收中起着重要作用 [47]。研究认为 ，毛竹林向
+常绿阔叶林扩张 ，土壤氮素氨化作用会增强 ，铵态
+氮供应量增加 ，硝态氮供应量减少 ，而毛竹对铵态
+氮具有偏向选择性吸收 [45]，因此 ，改变土壤氮素矿
+化可能是毛竹成功扩张 、维持种群稳定性的重要生
+态策略 。而周燕等 [48]发现 ，毛竹林有效氮（碱解氮
+和铵态氮）随毛竹入侵过程而增加 ，使得土壤固氮
+细菌生长受到抑制作用 ，毛竹替代原有林分后土壤
+固氮微生物丰度下降 。毛竹扩张进程中 ，林地内土
+壤净氨化速率和硝化速率的提高与真菌种类组成
+和功能的改变也有着密切关系 。毛竹向常绿阔叶
+林扩张后土壤腐生菌比例增加 ，共生菌比例减少 ，
+而林地真菌群落组成和类群与净氨化速率呈正相
+关，土壤氮供应的增加为毛竹的扩张提供了一个正
+向反馈 [49]。李永春等 [50] 在研究天目山毛竹入侵原
+始阔叶林时发现 ，毛竹通过其强大的鞭根系统向阔
+叶林扩张过程中 ，为营造自身生长的有利微环境 ，
+可能减弱或改变阔叶林土壤中真菌主导的异养硝
+化作用 ，导致土壤中氮素矿化的特征发生改变 ，并
+减少了真菌的丰度 。
+1.4 菌根的影响
+菌根是一些高等植物根系与真菌所形成的互
+惠共生体 ，具有丰富的多样性 [51-52]。真菌与根系共
+生后菌丝可以延伸到根周围营养匮乏区之外 ，扩大
+细根吸收表面积和空间范围 ，植物对土壤资源的利
+用率提高 ，并能更好地应对气候 、干旱等环境胁迫 ，
+促进宿主植物生长 ，同时也会影响地下生物群落结
+构[53-55]。毛竹林扩张后 ，土壤环境发生改变 ，菌根
+侵染频率和强度发生变化 ，进而影响菌根真菌及其
+他土壤微生物群落结构与多样性 。研究发现 ，毛竹
+的扩张可使邻域针阔树的丛枝菌根侵染频率和强
+度明显增加 ，且过渡带林木根系衰弱 ，出现病态 [56]。
+但毛竹本身对菌根的依赖程度较低 ，扩张前后毛竹
+根的菌根侵染频率和强度没有差异 ，丛枝菌根真菌
+侵染强度弱 ，受侵染根皮层细胞比例低 ，且多为菌
+丝。Qin 等[57]认为 ，竹林扩张过程中林地菌根真菌
+群落物种多样性的改变与土壤理化性状有关 ，丛枝
+菌根真菌物种数量 （OTU） 、丰富度均与土壤 pH 呈
+负相关关系 。与毛竹林相比 ，扩张后的竹阔混交林
+内土壤 pH 显著降低 ，而菌根真菌群落的物种数量
+及丰富度则显著提高 。此外，菌根真菌会影响其他
+土壤微生物的多样性 。何森[14]发现菌根作用使毛
+竹扩张地区土壤根际碳周转细菌 、真菌物种多样性
+上升 。而根系对土壤碳循环真菌生长存在抑制作
+用，在根和菌根的共同作用下真菌物种多样性反而
+有所降低。
+2 毛竹林扩张对土壤动物群落的影响
+2.1 土壤动物群落结构的影响
+土壤动物通过挖掘 、筑穴及对凋落物的裂解取
+食等方式，参与生态系统的养分循环和碳循环，并促
+进植物从土壤有机质中获取矿质营养 [58]。研究发
+现[59]土壤动物群落多样性与其所处的微生境密切相
+关。毛竹向阔叶林扩张过程中林地土壤甲螨数量增
+加但多样性降低 。这是因为阔叶林凋落物层较厚 、
+水热条件好、原生植被保存较好，能为土壤甲螨提供
+丰富的食物源和栖息环境，土壤甲螨多样性指数高。
+而竹林凋落物层较薄、植被单一，致使土壤甲螨个体
+数多但类群数少 。佟富春等[60]也发现全氮 、全碳含
+量较高的林地土壤甲螨数量亦较高 ，且生境间甲螨
+群落结构的空间差异充分反映了毛竹扩张后植被演
+替对土壤甲螨生境的影响 。竹阔混交林 、常绿阔叶
+林土壤甲螨以体壁骨化程度较高的甲螨为主 ，而毛
+竹林中骨化程度较低 、体壁较柔的低等无翅类甲螨
+较多。
+2.2 土壤动物营养级结构的影响
+毛竹扩张导致的生境变化会影响土壤动物的营
+养级结构。Wei 等[61]认为尽管毛竹入侵降低了林地
+凋落物及土壤中动物的丰富度、多样性，但林地内不
+同营养级结构的土壤动物对毛竹扩张的响应并不一
+致，以根系为食源的植食类土壤动物受到的影响最
+大，捕食类和腐食类动物的多样性受到的影响不大，
+但群落组成随着凋落物和猎物种类的改变而发生很
+大变化。廖丽琴等[62]也发现，毛竹扩张过程中腐食
+类土壤动物群落差异可能与土壤环境变化有关 ，土
+壤有机质含量等的变化会使得腐食类土壤动物数量
+马 毅等：毛竹林扩张对土壤生物群落结构的影响
+-- 67
+
+===== PDF Page 5 =====
+
+安徽农学通报 2023 年 19 期林业科学
+先增后减，捕食类土壤动物比例先降后升。
+3 结语
+近年来，毛竹林向周边森林进行扩张而产生的
+问题愈发明显，对森林生态系统的稳定性造成威胁。
+毛竹林扩张后通过克隆特性对被入侵群落生态功能
+产生影响 ，进而改变原有的土壤生物群落多样性 。
+本文总结了毛竹在扩张过程中对受侵生态系统内土
+壤生物（土壤微生物 、土壤动物等）群落结构与多样
+性产生的影响，以及毛竹扩张后的植被演替、地表凋
+落物状况 、土壤环境特征与土壤生物群落结构多样
+性之间的关系 ，为毛竹林扩张的生态化控制与生态
+风险评估等研究提供参考 ，维护生态系统内生物多
+样性等生态服务功能的稳定与平衡。由于毛竹克隆
+特征具有一定复杂性 ，当前毛竹扩张防控存在一定
+难度，今后可采用人工采伐 、生物化感 、生态改造等
+多种方式相结合的方式 ，对毛竹林扩张进行生态化
+控制，维护生态系统内生物多样性等生态服务功能
+的稳定与平衡。
+参考文献
+[1] 杨清培，王兵，郭起荣，等 . 大岗山毛竹扩张对常绿阔叶
+林生态系统碳储特征的影响 [J]. 江西农业大学学报 ，
+2011，33（3） ：529-536.
+[2] 刘广路，刘希珍，李雁冰，等 . 毛竹向撂荒地扩展过程中
+细根性状变化特征 [J]. 热带作物学报 ，2017，38（7） ：
+1204-1209.
+[3] 沈蕊，白尚斌，周国模，等 . 毛竹种群向针阔林扩张的根
+系形态可塑性[J]. 生态学报，2016，36（2） ：326-334.
+[4] 赵雨虹 ，范少辉 ，罗嘉东 . 毛竹扩张对常绿阔叶林土
+壤性质的影响及相关分析 [J]. 林业科学研究 ，2017，
+30（2） ：354-359.
+[5] 白尚斌，周国模，王懿祥，等 . 天目山保护区森林群落植
+物多样性对毛竹入侵的响应及动态变化 [J]. 生物多样
+性，2013，21（3） ：288-295.
+[6] 张国，郑春燕，李钰飞，等 . 喀斯特地区石漠化生态修复
+对土壤生物多样性的影响 [J]. 生态学报 ，2023，43（1） ：
+432-440.
+[7] 时雷雷，傅声雷 . 土壤生物多样性研究：历史、现状与挑
+战[J]. 科学通报，2014，59（6） ：493-509.
+[8] 周燕，刘彩霞，徐秋芳，等 . 毛竹入侵森林对固氮微生物
+群 落 结 构 和 丰 度 的 影 响[J]. 植 物 营 养 与 肥 料 学 报，
+2018，24（4） ：1047-1057.
+[9] 陈珺，张庆晓，顾娇，等 . 毛竹入侵对杉木林生长和植被
+组成的初期影响[J]. 福建农林大学学报（自然科学版） ，
+2021，50（4） ：517-523.
+[10] 王秀云，宋绪忠，杨华，等 . 毛竹不同扩张阶段林分的
+结 构 特 征[J]. 东 北 林 业 大 学 学 报，2021，49（11） ：
+39-44.
+[11] 王美溪，刘珂艺，邢亚娟 . 气候变化背景下土壤微生物
+与植物物种多样性关联分析[J]. 中国农学通报，2018，
+34（20） ：111-117.
+[12] 王奇赞，徐秋芳，姜培坤，等 . 天目山毛竹入侵阔叶林
+后土壤细菌群落 16S rDNA V 3 区片段 PCR 的 DGGE
+分析[J]. 土壤学报，2009，46（4） ：662-669.
+[13] 宿晓琳，李英滨，杨波，等 . 植物多样性对亚热带森林
+土壤微生物群落的影响[J]. 生态学杂志，2018，37（8） ：
+2254-2261.
+[14] 何森 . 基于 DNA-SIP 研究竹林扩张对参与土壤碳循
+环微生物的影响[D]. 赣州：江西理工大学，2021.
+[15] 李伟成，盛海燕，陈伟杰，等 . 毛竹入侵马尾松林的土
+壤菌群多样性变化 [J]. 应用生态学报 ，2018，29（12） ：
+3969-3976.
+[16] 王意锟，方升佐，唐罗忠 . 营林措施及环境与森林凋落
+物分解的相互关系研究进展[J]. 世界林业研究，2011，
+24（2） ：47-52.
+[17] LIU Q，YIN R，TAN B，et al. Nitrogen addition and plant
+functional type independently modify soil mesofauna ef ⁃
+fects on litter decomposition [J]. Soil biology and bio ⁃
+chemistry，2021，160：108340.
+[18] VOLIK O ，PETRONE R M ，PRICE J S . Soil respiration
+and litter decomposition along a salinity gradient in a sa ⁃
+line boreal Fen in the Athabasca Oil Sands Region [J].
+Geoderma，2021，395：115070.
+[19] EASTMAN B A ，ADAMS M B ，PETERJOHN W T . The
+path less taken ：long-term N additions slow leaf litter de ⁃
+composition and favor the physical transfer pathway of
+soil organic matter formation [J]. Soil biology and bio ⁃
+chemistry，2022，166：108567.
+[20] KÖGEL-KNABNER I . The macromolecular organic
+composition of plant and microbial residues as inputs to
+soil organic matter [J]. Soil biology and biochemistry ，
+2002，34（2） ：139-162.
+[21] 王小平，杨雪，杨楠，等 . 凋落物多样性及组成对凋落
+物分解和土壤微生物群落的影响[J]. 生态学报，2019，
+39（17） ：6264-6272.
+-- 68
+
+===== PDF Page 6 =====
+
+[22] 刘秉儒，张文文，李学斌 . 贺兰山不同林分凋落物微生
+物群落特征与影响因素 [J]. 生态学报 ，2021，41（20） ：
+8145-8158.
+[23] FONTAINE S ，HENAULT C ，AAMOR A ，et al . Fungi
+mediate long term sequestration of carbon and nitrogen
+in soil through their priming effect [J]. Soil biology and
+biochemistry，2011，43（1） ：86-96.
+[24] MORA-GÓMEZ J ，ELOSEGI A ，DUARTE S ，et al . Dif⁃
+ferences in the sensitivity of fungi and bacteria to season
+and invertebrates affect leaf litter decomposition in a
+mediterranean stream [J]. FEMS microbiology ecology ，
+2016，92（8） ：fiw121.
+[25] 卢小妮，陈露雨，李永春，等 . 毛竹林和阔叶林凋落物
+互置对土壤氮矿化的影响及微生物贡献 [J]. 生态学
+报，2022，42（12） ：4988-4997.
+[26] 张冰冰，万晓华，杨军钱，等 . 不同凋落物质量对杉木
+人工林土壤微生物群落结构的影响 [J]. 土壤学报 ，
+2021，58（4） ：1040-1049.
+[27] 张磊，贾淑娴，李啸灵，等 . 改变凋落物和根系输入对
+米槠天然林土壤微生物群落的影响 [J]. 水土保持学
+报，2021，35（6） ：270-277.
+[28] 王越，罗雪媛，李永春，等 . 毛竹与阔叶林凋落物添加
+对土壤细菌群落的影响[J]. 农业生物技术学报，2020，
+28（6） ：951-962.
+[29] 王纪杰 ，徐秋芳 ，姜培坤 . 毛竹凋落物对阔叶林土壤
+微生物群落功能多样性的影响 [J]. 林业科学 ，2008，
+44（9） ：146-151.
+[30] UMEMURA M ，TAKENAKA C . Changes in chemical
+characteristics of surface soils in hinoki cypress
+（Chamaecyparis obtusa）forests induced by the invasion
+of exotic Moso bamboo （Phyllostachys pubescens）in cen ⁃
+tral Japan[J]. Plant species biology ，2015，30（1） ：72-79.
+[31] LI Z Z ，ZHANG L ，DENG B L ，et al . Effects of moso
+bamboo（Phyllostachys edulis）invasions on soil nitrogen
+cycles depend on invasion stage and warming [J]. Environ⁃
+mental science and pollution research ，2017，24（32） ：
+24989-24999.
+[32] 付浩，曾歆花，宋志琳，等 . 三种城市景观竹土壤微生
+物群落结构特征[J]. 土壤，2022，54（6） ：1165-1174.
+[33] 王楠，王传宽，潘小承，等 . 模拟酸雨对毛竹入侵阔叶
+林缓冲区土壤细菌群落多样性的影响[J]. 环境科学研
+究，2020，33（6） ：1478-1487.
+[34] 马元丹 ，江洪 ，余树全 ，等 . 模拟酸雨对毛竹凋落物
+分解的影响 [J]. 中山大学学报（自然科学版 ） ，2010，
+49（2） ：95-99.
+[35] 池鑫晨 ，宋超 ，朱向涛 ，等 . 毛竹入侵常绿阔叶林对
+土 壤 活 性 有 机 碳 氮 的 动 态 影 响[J]. 生 态 学 杂 志，
+2020，39（7） ：2263-2272.
+[36] 马鑫茹 ，郑旭理 ，郑春颖 ，等 . 毛竹扩张对常绿阔叶
+林土壤微生物群落的影响 [J]. 应用生态学报 ，2022，
+33（4） ：1091-1098.
+[37] SONG Q N ，LU H，LIU J，et al. Accessing the impacts of
+bamboo expansion on NPP and N cycling in evergreen
+broadleaved forest in subtropical China [J]. Scientific re ⁃
+ports，2017，7：40383.
+[38] WU C S ，MO Q F ，WANG H K ，et al . Moso bamboo
+（Phyllostachys edulis（Carriere）J. HouZeau）invasion af ⁃
+fects soil phosphorus dynamics in adjacent coniferous
+forests in subtropical China [J]. Annals of forest science ，
+2018，75（1） ：1-11.
+[39] 方韬，李永春，姚泽秀，等 . 种植阔叶树种和毛竹对土
+壤有机碳矿化与微生物群落结构的影响 [J]. 应用生态
+学报，2021，32（1） ：82-92.
+[40] 赵天心，毛新伟，程敏，等 . 毛竹种植对土壤细菌和真
+菌群落结构及多样性的影响[J]. 应用生态学报，2017，
+28（11） ：3740-3750.
+[41] GUO X P ，CHEN H Y H ，MENG M J ，et al . Effects of
+land use change on the composition of soil microbial
+communities in a managed subtropical forest [J]. Forest
+ecology and management ，2016，373：93-99.
+[42] 王雪芹，张奇春，姚槐应 . 毛竹高速生长期土壤碳氮动
+态及其微生物特性 [J]. 生态学报 ，2012，32（5） ：1412-
+1418.
+[43] LIN Y T ，TANG S L ，PAI C W ，et al. Changes in the soil
+bacterial communities in a cedar plantation invaded by
+moso bamboo [J]. Microbial ecology ，2014，67（2）：
+421-429.
+[44] CHANG E H ，CHIU C Y . Changes in soil microbial com ⁃
+munity structure and activity in a cedar plantation in ⁃
+vaded by moso bamboo [J]. Applied soil ecology ，2015，
+91：1-7.
+[45] 宋庆妮，杨清培，刘骏，等 . 毛竹扩张对常绿阔叶林土
+壤氮素矿化及有效性的影响[J]. 应用生态学报，2013，
+24（2） ：338-344.
+[46] LI Y C ，LIU B R ，LI S H ，et al . Shift in abundance and
+structure of soil ammonia-oxidizing bacteria and ar ⁃
+chaea communities associated with four typical forest
+vegetations in subtropical region [J]. Journal of soils and
+马 毅等：毛竹林扩张对土壤生物群落结构的影响
+-- 69
+
+===== PDF Page 7 =====
+
+安徽农学通报 2023 年 19 期林业科学
+sediments，2014，14（9） ：1577-1586.
+[47] YUAN Z S ，LIU F ，LIU Z Y ，et al . Structural variability
+and differentiation of niches in the rhizosphere and endo ⁃
+sphere bacterial microbiome of moso bamboo （Phyllo⁃
+stachys edulis）[J]. Scientific reports，2021，11：1574.
+[48] 周燕，刘彩霞，徐秋芳，等 . 毛竹入侵森林对固氮微生
+物群落结构和丰度的影响 [J]. 植物营养与肥料学报 ，
+2018，24（4） ：1047-1057.
+[49] CHEN Z H ，LI Y C ，CHANG S X ，et al . Linking en ⁃
+hanced soil nitrogen mineralization to increased fungal
+decomposition capacity with Moso bamboo invasion of
+broadleaf forests [J]. Science of the total environment ，
+2021，771：144779.
+[50] 李永春，梁雪，李永夫，等 . 毛竹入侵阔叶林对土壤真
+菌 群 落 的 影 响 [J]. 应 用 生 态 学 报 ，2016，27（2） ：
+585-592.
+[51] STUTZ JEAN C ，RUTH C ，MARTIN CHRIS A ，et al .
+Patterns of species composition and distribution of arbus ⁃
+cular mycorrhizal fungi in arid regions of southwestern
+North America and Namibia ，Africa[J]. Canadian journal
+of botany，2000，78（2） ：237-245.
+[52] 储薇，郭信来，张晨，等 . 丛枝菌根真菌 -植物-根际微
+生物互作研究进展与展望 [J]. 中国生态农业学报（中
+英文） ，2022，30（11） ：1709-1721.
+[53] BUKOVSKÁ P，BONKOWSKI M，KONVALINKOVÁ T，
+et al. Utilization of organic nitrogen by arbuscular mycor ⁃
+rhizal fungi ：is there a specific role for protists and am ⁃
+monia oxidizers?[J]. Mycorrhiza，2018，28（5/6） ：465.
+[54] TEUTSCHEROVA N ，VAZQUEZ E ，ARANGO J ，et al .
+Native arbuscular mycorrhizal fungi increase the abun ⁃
+dance of ammonia-oxidizing bacteria ，but suppress ni ⁃
+trous oxide emissions shortly after urea application [J].
+Geoderma，2019，338：493-501.
+[55] FELLBAUM C R ，GACHOMO E W ，BEESETTY Y ，et
+al. Carbon availability triggers fungal nitrogen uptake
+and transport in arbuscular mycorrhizal symbiosis [J].
+Proceedings of the National Academy of Sciences of the
+United States of America ，2012，109（7） ：2666-2671.
+[56] 潘璐，牟溥，白尚斌，等 . 毛竹林扩张对周边森林群落
+菌 根 系 统 的 影 响[J]. 植 物 生 态 学 报，2015，39（4） ：
+371-382.
+[57] QIN H ，NIU L M ，WU Q F ，et al . Bamboo forest expan ⁃
+sion increases soil organic carbon through its effect on
+soil arbuscular mycorrhizal fungal community and abun ⁃
+dance[J]. Plant and soil ，2017，420（1/2） ：407-421.
+[58] BONKOWSKI M . Protozoa and plant growth ：the micro ⁃
+bial loop in soil revisited [J]. The new phytologist ，2004，
+162（3） ：617-631.
+[59] 佟富春，肖以华，任荣荣，等 . 广州流溪河国家森林公
+园冬季甲螨群落对毛竹扩张的响应[J]. 林业与环境科
+学，2019，35（4） ：42-47.
+[60] 佟富春，吴智华，林瑞雪，等 . 毛竹扩张对土壤甲螨群
+落结构的影响 [J]. 东北林业大学学报 ，2022，50（2） ：
+59-64.
+[61] WEI Q Y ，YIN R ，HUANG J H ，et al . The diversity of
+soil mesofauna declines after bamboo invasion in sub ⁃
+tropical China [J]. Science of the total environment ，
+2021，789：147982.
+[62] 廖丽琴，刘苑秋，孔凡前，等 . 庐山冬季土壤动物群落
+及功能群对毛竹扩张的响应 [J]. 江西农业大学学报 ，
+2017，39（4） ：721-730.
+（责编：何 艳）
+-- 70

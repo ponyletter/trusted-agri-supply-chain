@@ -1,0 +1,466 @@
+===== PDF Page 1 =====
+
+安徽农学通报 2023 年 17 期 动物科学
+虾青素的提取与合成 工艺及在水产养殖中的应用
+陈 雯
+（庐江县白湖镇农业技术推广服务站，安徽庐江 231500）
+摘要 由于虾青素其特殊的结构，近年来关于虾青素在水产养殖中的多种重要的生理功能已被报道。本文
+梳理了虾青素的提取与合成在水产养殖中发挥的各种重要作用，并着重介绍了虾青素的着色功能，促进生长、繁
+殖、发育等方面的功能，为虾青素在水产养殖中的大规模应用提供参考。
+关键词 虾青素；工艺；水产养殖；应用
+中图分类号 S963.7 文献标识码 A
+文章编号 1007-7731（2023）17-0067-06
+虾青素是类胡萝卜素的一种 ，对水产动物不仅
+具有较好的着色效果，且可以起到防止变色、变质等
+保鲜作用[1]。虾青素具有高效抗氧化 、抗癌变、增强
+免疫、保护眼睛和中枢神经系统等功能，目前已广泛
+应用于医药 、饲料、食品、化妆品等生产 [2]。虾青素
+来源包括人工合成和天然提取 ，目前国内外常见的
+天然虾青素产品主要来源于水产品废弃物 、微生物
+和转基因植物等 。在水产养殖业中 ，虾青素主要作
+为新型高效的饲料添加剂被广泛应用。
+1 虾青素简介
+虾青素（Astaxanthin）分子式为 C40H52O4。虾青
+素属于一种脂溶性及水溶性的色素。晶体状虾青素
+熔点 224 ℃，是一种深紫褐色粉末 ，色泽为粉红色 ，
+不溶于水 ，易溶于丙酮 、苯、氯仿等有机溶剂 。虾青
+素广泛存在于生物体内 ，尤其是鱼 、虾、蟹体内和鸟
+类的羽毛中 ，例如火烈鸟 、朱鹭的羽毛 、大麻哈鱼的
+肉、鲑鱼的肉、虾蟹的甲壳等。由于动物不能自行合
+成虾青素 ，虽然有些甲壳类动物可以将其他类胡萝
+卜素转化为虾青素，但无法达到体内需求量，所以需
+要从食物中摄取。海产鱼类和甲壳类动物大多数体
+内含有虾青素 ，这些虾青素一般是通过食物链从浮
+游植物和浮游动物中获得 [3-4]。虾青素不仅能使水
+产动物具有良好的外观品质 ，它还是动物生长和发
+育所必需的营养物质。
+虾青素分子两端末端环状结构上各有一个羟基
+（－OH） ，可与脂肪酸形成单酯 、双酯结构 。生物体
+内的酯化基团是虾青素与蛋白质结合的桥梁 ，游离
+或酯化状态影响虾青素在生物体内的稳定性 、与蛋
+白结合的程度和代谢的速度等 ，并且游离虾青素很
+难与蛋白结合，且更加容易被代谢清除。例如，健康
+活虾蟹体表颜色为青色，煮熟为橙红色，就是酯化虾
+青素与蛋白质分离引起的。
+2 虾青素的存在形式和获取途径
+2.1 虾青素的存在形式
+虾青素在不同动物、不同组织器官中分布不同，
+储存在生物体内更加稳定。未被氧化过的虾青素是
+酯化的虾青素 ，鱼的皮肤 、鱼鳞、鱼子中主要分布酯
+化态虾青素，肌肉、血浆和内脏器官主要分布游离态
+的虾青素 。蟹、虾等甲壳类动物酯化虾青素主要沉
+积在壳、性腺和肝胰腺上。
+2.2 虾青素的获取途径
+目前成熟的虾青素生产工艺包括生物提取法和
+化学合成法 ，常见天然虾青素主要来源于水产品
+废弃物 、微生物和转基因植物 。虾青素分子结构
+（图 1） ：以共轭不饱和双键形式联结 4 个异戊二烯 ，
+长的共轭不饱和双键结构对光、热、酸、碱、氧化物及
+酶等非常敏感 [5]。因此 ，如何优化提取工艺最大效
+率提取天然虾青素成为国际研究热点。
+作者简介 陈雯（1994—） ，女，安徽庐江人，助理工程师，从
+事农业技术推广工作。
+收稿日期 2023-08-11
+-- 67
+
+===== PDF Page 2 =====
+
+安徽农学通报 2023 年 17 期动物科学
+图 1 虾青素分子结构
+2.2.1 化学合成法 虾青素的合成方法有 2 种：
+直接合成法和间接合成法。直接合成法常用合成类
+胡萝卜素单体直接合成 ，间接合成法则是由其他类
+胡萝卜素氧化得到虾青素 。2 种合成法合成流程均
+十分复杂 ，得到的虾青素状态为 100% 游离，且多为
+顺式结构（天然虾青素多为反式结构） 。
+2.2.2 水产加工废弃物中提取 2022 年我国水
+产品年产量已达 6 869 万 t，水产品废弃物资源丰富，
+利用水产品废弃物提取虾青素可带来巨大经济效
+益，并促进我国水产养殖业的可持续发展 。传统的
+虾青素提取方法包括碱提法 、油溶法、索氏提取法 、
+有机溶剂提取法等 。近年来 ，酶提取法 、负压空化
+法、高压均质法、离子液体、脉冲电场法、超临界流体
+萃取法等新方法可低耗 、高效提取虾青素 。祖元刚
+等[6]对负压空化法提取虾青素的各项工艺条件进行
+初步研究 ，得出最佳提取工艺参数 ：提取溶剂为质
+量分数 80% 的乙醇溶液 ，提取时间 35 min，通气量
+0.2 m3/h。Martínez 等[7] 比较了脉冲电场法处理 、研
+磨、冻融、热处理、超声处理雨生红球藻等方式下虾
+青素的提取率 ，结果表明脉冲电场法处理后虾青素
+提取率为 96%，其他提取方法最高提取率为 80%。
+张晔等[8]研究纤维素酶 、果胶酶以及复合酶对雨生
+红球藻破壁效果 ，并通过响应面优化酶解破壁辅助
+提取虾青素 ，发现当纤维素酶和果胶酶酶活力配比
+1∶1（U/U） ，加酶量 7 000 U/mL，pH 4.9，温度 49 ℃，
+时间 6 h，虾青素提取率为 71.08%，且复合酶法辅助
+提取方法简单、条件温和、绿色安全、效率高。此外，
+柱层析法 、高效液相色谱法 、重结晶法 、高速逆流色
+谱法等纯化虾青素的方法也在不断发展中。水产品
+废弃物中虾青素含量相对较低，提取工艺复杂，费用
+较高。因此，经济高效提取虾青素已成为生产业亟
+待解决的难题。
+2.2.3 微生物生产 多类自然界微生物（藻类、真
+菌、细菌等）能够合成天然虾青素，目前研究生产使用
+较 多 的 是 红 发 夫 酵 母 （Xanthophyllomyces den ⁃
+drorhous）和 雨 生 红 球 藻 （Haematococcus Pluvia ⁃
+lis）[9-10]。优良红发夫酵母菌株可积累占干重 0.5% 左
+右的虾青 素，且发酵工艺成熟 ，能短时间内获得产
+物[11]，但受碳源 、氮源 、温度 、pH、溶氧等发酵条件
+的影响较大 ，发酵成本高 ，产生的虾青素为抗氧化
+活性低的右旋异构体 ，因此红发夫酵母不能作为最
+好的天然虾青素生产工具 。目前主要生产工具为
+雨生红球藻 ，其能积累占菌株干重 4%～5% 的虾青
+素，但雨生红球藻的生长条件极其苛刻 ，对水质、光
+照和培养环境的要求高 ，培养周期长 ，技术要求严
+格，且虾青素在其体内的积累发生在不适于其细胞
+生物量积累的胁迫环境下 ，因此大规模生产比较
+困难[12-13]。
+2.2.4 转基因植物生产 高等植物中普遍存在虾
+青素合成所需前体 β-胡萝卜素 、β-胡萝卜素羟化
+酶，但不含 β-胡萝卜素酮化酶 ，因此不能进行虾青
+素合成 。目前研究通过向植物体内导入 β-胡萝卜
+素酮化酶，已成功让烟草[14-15]、土豆[16]、拟南芥[17]、莲
+花[18]、玉米[19]等植物产生虾青素，但转基因植物中产
+生的虾青素含量不稳定 、存在中间代谢产物积累等
+问题。因此，发掘和利用植物自身（如植物中夏侧金
+盏花花瓣中含有虾青素 ，含量为花瓣干重的 1% 左
+右[20]）的虾青素合成相关基因，将成为基因工程生产
+虾青素的重要研究方向。
+3 虾青素在水产养殖中的应用
+虾青素已被应用于食品、医药和饲料等行业，但
+目前主要是作为新型高效的饲料添加剂被应用于水
+产养殖业中。
+3.1 着色作用
+虾青素与不同种类的蛋白质相结合 ，可呈现出
+红、橙、黄、绿、蓝、紫等颜色。
+3.1.1 促进养殖鱼类的着色 在饲料中添加虾青
+素可使鲑鱼和鲟鱼等养殖鱼类的皮肤 、肌肉呈鲜红
+-- 68
+
+===== PDF Page 3 =====
+
+色，且肉味更为鲜美 [21]。Nickell 等[22]通过投喂虹鳟
+不同脂肪水平的饲料发现 ，虾青素的着色程度和效
+率随饲料内脂类物质含量的升高而升高 。张春燕
+等[23]研究发现饲料中添加 1.0 g/kg 合成虾青素组和
+添加含 0.1 g/kg 虾青素的雨生红球藻提取物组，虹鳟
+（Oncorhynchus mykiss）肌肉红度值、黄度值均显著高
+于对照组 。Nogueira 等[24]研究发现日粮中补充虾青
+素（50 或 80 mg/kg，持续 6 个月；或 50 mg/kg，持续 3 个
+月，然后 80 mg/kg，连续 3 个月）对红鲷（Red snapper）
+的胸鳍和尾部皮肤色调和色度产生积极影响 ，并使
+色 调 和 色 度 值 接 近 野 生 个 体。 李 耀 鹏 等[25] 选 择
+17 万余尾平均体重约 1 kg 的三倍体虹鳟（Oncorhyn⁃
+chus mykiss）进行饲料虾青素水平对三倍体虹鳟生
+长性能、出成率和肌肉着色影响的中试试验，发现添
+加 40 mg/L 和 30 mg/L 虾青素饲料分别在虹鳟上市
+前 7 个月和 9 个月进行投喂，肉色即可达标。王宏宇
+等[26]饲喂大泷六线鱼（Hexagrammos otakii）添加虾青
+素的饲料 ，60 d 后结果显示当添加剂量为 0.10%～
+0.20% 时鱼体背部的亮度 、红度、黄度，腹部的红度、
+黄度及尾部的亮度、黄度均显著高于对照组，添加量
+为 0.05%～0.20% 时鱼体背部、腹部及尾部皮肤的虾
+青素沉积量均显著高于对照组。
+3.1.2 促进观赏鱼的着色 观赏鱼体色是由叶红
+素和叶黄素在体内积累泛色而成 ，观赏鱼体内不能
+合成这 2 种色素 ，必须从饲料中摄取 。观赏鱼饲料
+必须同时满足观赏鱼生长和发育需要及保持观赏鱼
+鲜艳体色 需要 。虾青素作为目前最好的着色剂可
+使观赏鱼类保持鲜艳体色 。陈晓明等 [27] 经过 60 d
+的试验发现饲料中添加 60 mg/kg 的虾青素可使金
+鱼的着色更自然鲜艳 。王锐 等[28] 研究 发现在饲料
+中添加 30 mg/kg 的虾青素，可显著改善丽鱼、红剑尾
+鱼和金鱼的鱼体色素沉积效果。孙学亮等[29]研究虾
+青素与不同载体（磷脂，维生素 E）的组合方式，发现
+虾青素与维生素 E、磷脂这 2 种载体的组合使鹦鹉鱼
+的体色显著变红 。王军辉等 [30]研究虾青素对锦鲤
+（Cyprinus carpio L.）体色的影响发现体色中红度值
+和黄度值在虾青素添加量为 400 mg/kg 时达到最大。
+3.1.3 对虾蟹的着色效应 虾蟹体表颜色决定其
+市场价值。虾青素在虾蟹体内与甲壳蛋白结合呈现
+出青绿色，经过高温加热蛋白质与原虾青素分离，颜
+色变为橙红色。金征宇等[31]用 60 mg/kg 的虾青素饲
+料 喂 养 罗 氏 沼 虾（Macrobrachium rosenbergii） ，35 d
+后 试 验 结 果 显 示 虾 体 内 总 类 胡 萝 卜 素 含 量 最 高
+（119.38 g/kg） ，高于对照组 40%。Chien 等[32]分别添
+加 50、100 mg/kg 的虾青素于日本囊对虾的饲料中 ，
+63 d 后发现虾壳和肌肉中的虾青素沉积率显著提
+高 。 Long 等[33] 在 成 年 中 华 绒 螯 蟹（Eriocheir sinen ⁃
+sis）饲料中添加富含天然虾青素的雨生红球藻粉 ，
+发现蟹卵巢和甲壳的红度随着雨生红球藻粉添加
+量的增加而显著增加 。同时苏芳 [34]的试验也证实
+了这点，其发现雨生红球藻饲料饲喂中华绒螯蟹可
+显 著 提 高 蟹 产 品 色 泽 和 质 量，其 中 蟹 卵 巢、肝 胰
+腺、背甲和表皮中的虾青素含量显著提高 ，且存在
+显著的剂量效应关系 ，雨生红球藻添加越高 ，体内
+虾青素积累量越高 。麻楠等 [35]提出育肥饲料中添
+加合成虾青素可显著提高中华绒螯蟹头胸甲 、肝
+胰腺和卵巢中的类胡萝卜素总量 、色泽和抗氧化
+能力，并建议雌蟹育肥饲料中添加合成虾青素含量
+90 mg/kg 左右。
+3.2 强抗氧化作用
+Shimidzu 等[36]经过体外研究发现虾青素淬灭单
+线态氧 、清除自由基的能力高于叶黄素和玉米黄 ，
+Lee 等[37]的研究也证实了这点 。王吉桥等 [38]在水温
+11.0～20.0 ℃、盐度 35、pH 7.5 的实验室条件下 ，饲
+喂仿刺参（Apostichopus japonicus）幼参分别添加 30、
+60、90 mg/kg β - 胡 萝 卜 素 和 虾 青 素 的 饲 料，饲 养
+80 d 后测定发现添加虾青素的各组仿刺参体腔液的
+平均总抗氧化能力值（12.77 U/mL）比添加 β-胡萝卜
+素的各组平均值（8.77 U/mL）高 45.61%，表明虾青素
+的抗氧化能力高于 β-胡萝卜素 。冯铭镭等 [39]在基
+础饲料中分别添加 31.50 mg/kg 红发夫酵母虾青素
+（P-AST）和 32.96 mg/kg 人工合成虾青素 （S-AST） ，
+饲喂虹鳟 112 d 后，发现 S-AST 和 P-AST 均能够调
+节虹鳟红肌抗氧化系统的功能及脂质代谢相关基因
+的表达。王照欣等[40]通过在等氮等脂饲料中添加加
+丽素粉红（含 10％虾青素）设计出 3 种虾青素浓度梯
+陈 雯：虾青素的提取与合成工艺及在水产养殖中的应用
+-- 69
+
+===== PDF Page 4 =====
+
+安徽农学通报 2023 年 17 期动物科学
+度 饲 料 饲 养 凡 纳 滨 对 虾（Litopenaeus vannamei ）亲
+虾，112 d 后研究表明饲料中添加适量虾青素能够提
+高亲虾的抗氧化能力和机体免疫功能。在食物保鲜
+方面，韩青佑[41]研究发现虾青素不仅可用于水果和
+食品等保鲜领域 ，更可为延长水果的货架期提供科
+学理论依据。李念等[42]研究表明 60 和 90 mg/L 的虾
+青素-羧甲基壳聚糖复合涂膜保鲜罗氏沼虾是一种
+安全、有效、可行的方法 ，能够抑制罗氏沼虾在冷藏
+期间感官品质下降 ，延缓脂质 氧化，延长罗氏沼虾
+货架期 3～4 d。
+3.3 抗应激作用
+Jyonouchi 等[43]研究表明 ，虾青素能增强体液免
+疫反应中 Th1（T 辅助细胞 1）和 Th2（T 辅助细胞 2）的
+活性，还能增加免疫球蛋白 IgA、IgM、IgG 的生成量，
+使动物具有更高的免疫调节活性 。Zhang 等[44]研究
+发现，凡纳滨对虾日粮中添加 125～150 mg/kg 的虾
+青素，可提升对虾机体的抗氧化能力和对低氧胁迫
+的耐受性 。Jiang 等[45]发现在中华绒螯蟹幼蟹日粮
+中添加雨生红球藻粉可降低氨胁迫时幼蟹死亡率 。
+Xie 等[46]在饲喂金鲳鱼（Trachinotus ovatus）80 d 后进
+行急性缺氧应激试验（1.2 mg/L） ，发现添加雨生红球
+藻组金鲳鱼机体炎症反应减轻 。Tizkar 等[47]研究表
+明日本沼虾（Macrobrachium nipponense）摄取虾青素
+（50～150 mg/kg）日粮 70 d 后，可以耐受缺氧 、氨胁
+迫、冷应激等各种物理和化学应激。
+3.4 促进生长、繁殖和发育
+在饲料中添加虾青素 ，可以显著提高虹鳟的生
+长和繁殖性能，可提高幼虾的存活率、鱼卵的浮力和
+存活率，可提高鲑鱼卵的受精率 、存活率和生长率 。
+金征宇等 [31]研究显示虾青素可明显提高罗氏沼虾
+的增重率 。李晨露 [48]研究表明虾青素对微囊藻毒
+素 造 成 的 斑 马 鱼（Barchydanio rerio var ）氧 化 应 激
+反应和氧化损伤有显著缓解效应 ，且虾青素浓度
+越高 ，对机体氧化应激的改善效果越好 。王照欣
+等[40]通过研究表明饲料中添加适量虾青素能够提
+高亲虾卵巢卵黄蛋白含量 、受精卵孵化率 、幼体变
+态率以及无节幼体和蚤状幼体数量 ，从而提高亲
+虾的繁殖性能。
+4 虾青素的安全性和应用展望
+日常食物中含有大量虾青素，虾、蟹类食物中含
+80～100 mg/kg 虾青素 ，野生红鲑鱼虾青素含量为
+30～58 mg/kg，鱼类平均虾青素浓度 40 mg/kg 左右，
+贝类平均虾青素浓度 10 mg/kg 左右。近年来 ，在动
+物和人体中的多项毒理学试验研究结果也表明虾青
+素是安全无毒的[49-50]。
+虾青素因其重要的生理功能和经济价值 ，在水
+产养殖、食品添加剂、化妆品和医药制品等方面具有
+巨大的应用潜力，随着国内外各行业的发展，虾青素
+的需求量会不断增加。目前国际上虾青素的合成与
+提取普遍存在合成提取方式复杂、产量低、费用高等
+缺点，不能满足大规模商业化生产需要 。利用现代
+生物技术开展高产虾青素菌株选育研究具有广阔的
+开发应用前景，需列入重点研究计划。
+参考文献
+[1] 李艳艳，翟占军，张银花，等 . 虾青素在水产养殖上的应
+用[J]. 北京农学院学报，2009，24（2） ：78-80.
+[2] 徐海燕，曹斌，陈静，等 . 虾青素的生物学功能及其应用
+[J]. 饲料广角，2012（11） ：23-25.
+[3] BEGUM H，YUSOFF F M ，BANERJEE S，et al. Availabil⁃
+ity and utilization of pigments from microalgae [J]. Critical
+reviews in food science and nutrition ，2016，56（13） ：
+2209-2222.
+[4] YTRESTOYL T ，AFANASYEV S ，RUYTER B ，et al .
+Transcriptome and functional responses to absence of
+astaxanthin in Atlantic salmon fed low marine diets [J].
+Comparative biochemistry and physiology part D ：genom⁃
+ics and proteomics ，2021（39） ：100841.
+[5] 黄文文，洪碧红，易瑞灶，等 . 虾青素生产方法及生物活
+性的研究进展[J]. 中国食品添加剂，2012（6） ：214-218.
+[6] 祖元刚 ，刘莉娜 ，薛艳华 ，等 . 负压空化法提取虾青素
+[J]. 东北林业大学学报，2007，35（2） ：59-60.
+[7] MARTÍNEZ J M ，GOJKOVIC Z ，FERRO L ，et al . Use of
+pulsed electric field permeabilization to extract astaxan⁃
+thin from the Nordic microalga Haematococcus pluvialis
+[J]. Bioresource technology，2019（289） ：121694.
+[8] 张晔，刘志伟，谭兴和 . 响应面法优化复合酶提取雨生
+红球藻中虾青素的工艺[J]. 食品工业科技，2019，40（22） ：
+87-92.
+[9] DOMÍNGUEZ-BOCANEGRA A R ，PONCE-NOYOLA
+-- 70
+
+===== PDF Page 5 =====
+
+T，TORRES-MUNOZ J A . Astaxanthin production by
+Phaffia rhodozyma and Haematococcus pluvialis ：a com ⁃
+parative study [J]. Applied microbiology and biotechnol ⁃
+ogy，2007，75（4） ：783-791.
+[10] HAQUE F ，DUTTA A ，THIMMANAGARI M ，et al . In⁃
+tensified green production of astaxanthin from Haemato ⁃
+coccus pluvialis [J]. Food and bioproducts processing ，
+2016（99） ：1-11.
+[11] VISSER H ，VAN OOYEN A J J ，VERDOES J C . Meta⁃
+bolic engineering of the astaxanthin-biosynthetic path ⁃
+way of Xanthophyllomyces dendrorhous [J]. FEMS yeast
+research，2003，4（3） ：221-231.
+[12] LORENZ R T ，CYSEWSKI G R . Commercial potential
+for Haematococcus microalgae as a natural source of
+astaxanthin[J]. Trends in biotechnology ，2000，18（4） ：
+160-167.
+[13] OROSA M ，TORRES E ，FIDALGO P ，et al . Production
+and analysis of secondary carotenoids in green algae [J].
+Journal of applied phycology ，2000，12（3-5） ：553-556.
+[14] GERJETS T，SANDMANN M，ZHU C F ，et al. Metabolic
+engineering of ketocarotenoid biosynthesis in leaves and
+flowers of tobacco species [J]. Biotechnology journal ，
+2007，2（10） ：1263-1269.
+[15] HASUNUMA T ，MIYAZAWA S I ，YOSHIMURA S ，et
+al. Biosynthesis of astaxanthin in tobacco leaves by trans ⁃
+plastomic engineering [J]. The plant journal ：for cell and
+molecular biology，2008，55（5） ：857-868.
+[16] MORRIS W L ，DUCREUX L J M ，FRASER P D ，et al .
+Engineering ketocarotenoid biosynthesis in potato tubers
+[J]. Metabolic engineering，2006，8（3） ：253-263.
+[17] STALBERG K ，LINDGREN O ，EK B ，et al . Synthesis of
+ketocarotenoids in the seed of Arabidopsis thaliana [J].
+The plant journal ：for cell and molecular biology ，2003，
+36（6） ：771-779.
+[18] SUZUKI S ，NISHIHARA M ，NAKATSUKA T ，et al .
+Flower color alteration in Lotus japonicus by modifica ⁃
+tion of the carotenoid biosynthetic pathway [J]. Plant cell
+reports，2007，26（7） ：951-959.
+[19] ZHU C F ，NAQVI S ，BREITENBACH J ，et al . Combina⁃
+torial genetic transformation generates a library of meta ⁃
+bolic phenotypes for the carotenoid pathway in maize [J].
+Proceedings of the national academy of sciences of the
+United States of America ，2008，105（47）：18232-
+18237.
+[20] MAOKA T ，ETOH T ，KISHIMOTO S ，et al . Carotenoids
+and their fatty acid esters in the petals of Adonis aestiva ⁃
+lis[J]. Journal of oleo science ，2011，60（2） ：47-52.
+[21] 于孝东，姚维志，栾会妮，等 . 虾青素的开发及其在水
+产养殖上的应用[J]. 饲料博览，2005（4） ：42-45.
+[22] NICKELL D C ，BROMAGE N R . The effect of dietary
+lipid level on variation of flesh pigmentation in rainbow
+trout（Oncorhynchus mykiss）[J]. Aquaculture，1998，161
+（1-4） ：237-251.
+[23] 张春燕，文登鑫，姚文祥，等 . 不同来源虾青素对虹鳟
+生长性能 、肉色和抗氧化能力的影响 [J]. 动物营养学
+报，2021，33（2） ：1008-1019.
+[24] NOGUEIRA N ，CANADA P ，CABOZ J ，et al . Effect of
+different levels of synthetic astaxanthin on growth ，skin
+color and lipid metabolism of commercial sized red porgy
+（Pagrus pagrus）[J]. Animal feed science and technol ⁃
+ogy，2021（276） ：114916.
+[25] 李耀鹏，杨旭，公保才旦，等 . 三倍体虹鳟饲料虾青素
+添加策略探讨[J]. 河北渔业，2023（1） ：5-7.
+[26] 王宏宇，陈岩，张译文，等 . 虾青素对大泷六线鱼幼鱼
+生长、体色及抗氧化能力的影响 [J]. 南方农业 ，2023，
+17（9） ：197-201.
+[27] 陈晓明，徐学明，金征宇 . 富含虾青素的法夫酵母对金
+鱼体色的影响[J]. 中国水产科学，2004，11（1） ：70-73.
+[28] 王锐，费小红 . 四种增色剂在观赏鱼中应用的研究 [J].
+北京水产，2005（4） ：37-38.
+[29] 孙学亮，季延滨，白东清，等 . 虾青素混合物对鹦鹉鱼着
+色和生理机能的影响[J]. 江苏农业科学，2017，45（14） ：
+143-145.
+[30] 王军辉，熊建利，张东洋，等 . 饲料中添加虾青素对锦
+鲤生长、体色、抗氧化能力和免疫力的影响[J]. 动物营
+养学报，2019，31（9） ：4144-4151.
+[31] 金征宇，过世东，吕玉华 . 饲料中添加富含虾青素的法
+夫酵母对罗氏沼虾的体色及生长状况的影响 [J]. 饲料
+工业，1999，20（10） ：29-31.
+[32] CHIEN Y H ，SHIAU W C . The effects of dietary supple ⁃
+mentation of algae and synthetic astaxanthin on body
+astaxanthin，survival，growth，and low dissolved oxygen
+stress resistance of kuruma prawn ，Marsupenaeus japoni ⁃
+cus Bate[J]. Journal of experimental marine biology and
+ecology，2005，318（2） ：201-211.
+[33] LONG X W ，WU X G ，ZHAO L ，et al . Effects of dietary
+supplementation with Haematococcus pluvialis cell pow ⁃
+der on coloration ，ovarian development and antioxidation
+陈 雯：虾青素的提取与合成工艺及在水产养殖中的应用
+-- 71
+
+===== PDF Page 6 =====
+
+安徽农学通报 2023 年 17 期动物科学
+capacity of adult female Chinese mitten crab ，Eriocheir
+sinensis[J]. Aquaculture，2017（473） ：545-553.
+[34] 苏芳 . 类胡萝卜素在藻虾蟹鱼中的结构分布特征及虾
+青素异构化研究[D]. 青岛：中国科学院大学（中国科学
+院海洋研究所） ，2018.
+[35] 麻楠，龙晓文，赵磊，等 . 饲料中添加合成虾青素对中华
+绒螯蟹成体雌蟹性腺发育、色泽和抗氧化能力的影响
+[J]. 水生生物学报，2017，41（4） ：755-765.
+[36] SHIMIDZU N，GOTO M，MIKI W. Carotenoids as singlet
+oxygen quenchers in marine organisms [J]. Fisheries sci ⁃
+ence，1996，62（1） ：134-137.
+[37] LEE S H ，MIN D B . Effects，quenching mechanisms，and
+kinetics of carotenoids in chlorophyll-sensitized photo ⁃
+oxidation of soybean oil [J]. Journal of agricultural and
+food chemistry，1990，38（8） ：1630-1634.
+[38] 王吉桥，樊莹莹，徐振祥，等. 饲料中β-胡萝卜素和虾青
+素添加量对仿刺参幼参生长及抗氧化能力的影响 [J].
+大连海洋大学学报，2012，27（3） ：215-220.
+[39] 冯铭镭，王磊，龙晓文，等 . 不同来源虾青素对虹鳟红肌
+抗氧化和脂质代谢的影响 [J]. 中国饲料 ，2023（1） ：
+82-88.
+[40] 王照欣，梁萌青，卫育良，等 . 虾青素对凡纳滨对虾亲虾
+繁殖性能、抗氧化能力和免疫功能的影响[J]. 动物营养
+学报，2023，35（2） ：1195-1205.
+[41] 韩青佑. 虾壳中虾青素的提取及其在保鲜中的应用[D].
+上海：上海海洋大学，2017.
+[42] 李念，陈露珠，汪之和. 虾青素-羧甲基壳聚糖复合涂膜
+对罗氏沼虾保鲜效果的影响 [J]. 食品与发酵工业 ，
+2021，47（16） ：166-172.
+[43] JYONOUCHI H，SUN S，GROSS M. Effect of carotenoids
+on in vitro immunoglobulin production by human periph ⁃
+eral blood mononuclear cells ：astaxanthin，a carotenoid
+without vitamin A activity ，enhances in vitro immuno ⁃
+globulin production in response to a T-dependent stimu ⁃
+lant and antigen [J]. Nutrition and cancer ，1995，23（2） ：
+171-183.
+[44] ZHANG J ，LIU Y J ，TIAN L ，et al . Effects of dietary
+astaxanthin on growth，antioxidant capacity and gene ex ⁃
+pression in Pacific white shrimp Litopenaeus vannamei
+[J]. Aquaculture nutrition，2013（19） ：917-927.
+[45] JIANG X D ，ZU L，WANG Z Y ，et al. Micro-algal astax⁃
+anthin could improve the antioxidant capability ，immu⁃
+nity and ammonia resistance of juvenile Chinese mitten
+crab，Eriocheir sinensis [J]. Fish & shellfish immunology ，
+2020（102） ：499-510.
+[46] XIE J J ，FANG H H ，HE X S ，et al. Study on mechanism
+of synthetic astaxanthin and Haematococcus pluvialis im⁃
+proving the growth performance and antioxidant capacity
+under acute hypoxia stress of golden pompano （Trachino⁃
+tus ovatus）and enhancing anti-inflammatory by activat ⁃
+ing Nrf 2-ARE pathway to antagonize the NF- κB path ⁃
+way[J]. Aquaculture，2020（518） ：734657.
+[47] TIZKAR B ，SEIDAVI A ，PONCE-PALAFOX J T ，et al .
+The effect of astaxanthin on resistance of juvenile
+prawns Macrobrachium nipponense （Decapoda：Palae⁃
+monidae）to physical and chemical stress [J]. Revista de
+biologia tropical，2014，62（4） ：1331-1341.
+[48] 李晨露 . 雨生红球藻源虾青素对 MC-LR 胁迫下斑马
+鱼胚胎的保护效应研究 [D]. 新乡 ：河南师范大学 ，
+2020.
+[49] 刘敏，胡嘉想，秦光和，等 . 虾青素的毒理学安全性评
+价[J]. 毒理学杂志，2008，22（3） ：244-246.
+[50] 石丽丽，韩超，赵金鹏，等 . 虾青素的毒理学安全性评
+价研究[J]. 中国食物与营养，2019，25（1） ：31-35.
+（责编：王 菁）
+-- 72

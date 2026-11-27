@@ -34,3 +34,5 @@ Use English for issue titles and provide a Chinese equivalent when it helps iden
 - [Thesis materials](thesis-materials/) contain the thesis Word file, its figure collection, and the two latest figures in [replacement-figures](thesis-materials/replacement-figures/).
 - [Revision 1](journal-submission/revision-1/) contains the revised manuscript (`revised-manuscript.docx` and `.doc`), the revision notes for the editor, the prepared figures, and the build scripts that generate the Word file from `build/content.js`. A [Markdown reading copy](markdown/revised-manuscript.md) is also available.
 - [Submitted manuscript in Markdown](markdown/submitted-manuscript.md) and [journal proof in Markdown](markdown/journal-proof.md) are reading copies. Use the originals to check pagination and layout.
+- [Revision 2 annotated manuscript](journal-submission/revision-2/editor-annotated-manuscript.docx) is the editor's returned Word file with five comments.
+- [Published journal examples](journal-submission/formatting/published-examples/) contains 14 searchable TXT extracts. Use these to compare article structure and editorial phrasing, and consult the PDFs for visual layout.

@@ -1,0 +1,685 @@
+===== PDF Page 1 =====
+
+安徽农学通报 2023 年 17 期 动物科学
+亚硝酸盐对鲆 鲽类急性毒性影响研究进展
+葛伟宏 1 赵心冉 1 刘栩华 1 吉 情 1 李云婷 1 曹 梅 1* 王兴强 1
+于佳辰 1 于润川 2
+（1 江苏海洋大学海洋科学与水产学院，江苏连云港 222005；
+2 连云港海之源水产育苗有限公司，江苏连云港 222005）
+摘要 亚硝酸盐是水生环境常见污染物，对水生生物具有毒性。鲆鲽类在国内外的水产养殖中占有重要地
+位，被广泛集约化养殖。本文总结了亚硝酸盐的来源、毒性机理以及其对水产养殖生物的危害，综述了硝酸盐对
+鲆鲽类组织器官、应激反应、生理功能、免疫应答以及细胞凋亡方面的影响。
+关键词 鲆鲽类；亚硝酸盐；急性毒性
+中图分类号 S968 文献标识码 A
+文章编号 1007-7731（2023）17-0077-09
+Research progress of effects of nitrite on acute toxicity of flounder
+GE Weihong1 ZHAO Xinran1 LIU Xuhua1 JI Qing1 LI Yunting1 CAO Mei1* WANG Xingqiang1
+YU Jiachen1 YU Runchuan2
+(1Jiangsu Ocean University , Lianyungang 222005, China;
+2Lianyungang Haizhiyuan Aquatic Products Seedling Co ., Ltd., Lianyungang 222005, China)
+Abstract Nitrite is a common pollutant in aquatic environment , which is also toxic to aquatic organisms .
+Flounder plays an important role in aquaculture at home and abroad and is widely cultivated intensively . In this paper ,
+the source , toxicity mechanism and toxicity influencing factors of nitrite to aquaculture were reviewed . This paper also
+discussed the effects of nitrate on tissues and organs , stress response , physiological function , immune response and cell
+apoptosis of flounder .
+Keywords flounder; nitrite; acute toxicity
+鲆鲽类是一种富含多种营养成分的鱼类 ，因它
+含有人体所需要的元素 ，且肉质鲜美 、口感细腻 ，目
+前已成为中国人民餐桌上常见的食物 。同时，鲆蝶
+类生长速度快、食性广、养殖周期短、效益高的特点，
+已使其成为中国海水养殖业中最具有代表性的产业
+之一。亚硝酸盐是水生环境常见污染物 ，对水生生
+物具有毒性。鲆鲽类在国内外的水产养殖中占有重
+要地位，被广泛集约化养殖 。本文总结了亚硝酸盐
+的来源、毒性机理以及其对水产养殖生物的危害，综
+述了硝酸盐对鲆鲽类组织器官 、应激反应 、生理功
+能、免疫应答以及细胞凋亡方面的影响。[1]。
+1 亚硝酸盐的来源和毒性机理
+亚硝酸盐（NO2-）是水生环境中常见的污染物 ，
+对水生生物具有毒性 。在天然水体中 ，亚硝酸盐浓
+度通常低于 0.1 mg/L。鲆鲽类主要在室内水池中进
+行高密度养殖及生产 ，养殖系统包括再循环和流经
+系统，其中海水经常被重复利用以节省能源，水质情
+况 是 影 响 鱼 类 品 质 和 生 产 水 平 的 最 重 要 因 素 之
+一[2-3]，因此有必要对此进行严格的水质控制 。水体
+基金项目 江苏省产学研合作项目（BY2022961） ；江苏海洋
+大学大学生创新创业训练计划 ；江苏海洋大学
+2023 年研究生科研与实践创新计划。
+作者简介 葛伟宏（1988—） ，男，江苏苏州人，硕士，从事养
+殖生态学方面工作。
+*通信作者
+收稿日期 2023-05-09
+-- 77
+
+===== PDF Page 2 =====
+
+安徽农学通报 2023 年 17 期动物科学
+生态正常时 ，亚硝酸盐等有害物质可以通过硝化细
+菌的作用被转化为无毒的物质 ，或者被水中藻类生
+物利用变成无毒的氮气。这样可以使水体环境处于
+自净平衡的状态 。然而，当水体中污染物超过了水
+体自我净化的能力时 ，水质恶化 。这会增加水中有
+害物质的含量，对水生生物健康产生威胁，影响水体
+生态平衡。
+在集约化鱼类养殖系统中 ，特别是在循环水养
+殖系统（RAS）中，亚硝酸盐浓度会逐渐增加 。此外，
+由于在高密度的养殖环境中大量使用高蛋白饲料 ，
+导致养殖生物排泄物中亚硝酸盐含量增加 ，最终导
+致大量亚硝酸盐的积聚。亚硝酸盐的不断积累对水
+生动物是有害的，目前，已有对各种淡水和海水物种
+（鱼类、软体动物和甲壳类）的毒性机制进行了研究。
+此外，水产养殖中会通过杀菌剂把有害和有益菌完
+全杀灭，这样也抑制了整个环境中有益菌的消化与
+溶解功能 ，同时水产养殖密度太大造成水体溶解氧
+浓度下降，硝化细菌在缺氧的条件下，其硝化作用也
+会降低。
+亚硝酸盐对动物的致毒机理 ：①亚硝酸盐会影
+响鱼、虾、蛙等动物体内的抗氧化酶活性 ，溶菌酶的
+活力和脾细胞的呼吸爆发力 ，从而降低动物的免疫
+能力；②亚硝酸盐还会将动物体内血红蛋白球中的
+血红蛋白转化为高铁血红蛋白 ，从而导致组织内缺
+氧，细胞膜的通透性改变，组织自溶性提高以及组织
+坏死等病理现象 。目前，亚硝酸盐对水生动物毒性
+效应方面的研究，多见于鱼、虾和鳖等[2]。
+在海水鱼类中 ，亚硝酸盐摄取的途径已被证明
+发生在肠道和鳃上皮 [3]。一些研究还发现 ，亚硝酸
+盐浓度过高会减缓海鱼的生长，扰乱离子平衡，并引
+起缺氧应激 ，但亚硝酸盐毒性的分子机制尚未完全
+了解[4]。关于亚硝酸盐对鲆鲽类以及整个鱼类的毒
+性机理研究一直在进行。
+2 亚硝酸盐的主要协同因子
+导致亚硝酸盐中毒的主要因子包括接触时间 、
+电离强度 、铁离子数量 、pH 和溶氧浓度等 。亚硝酸
+盐对鱼的毒性与接触时间有关。在接触时间不超过
+24 h 时，其半致死剂量（LD50/LCt50）通常高于最高
+值。但随着接触时间的延长 ，其毒性逐渐减弱 。此
+外，相同含量的亚硝酸盐在中等分子强度的软水体
+中比硬水体毒性更强 ，在淡水中比在海水中毒性更
+强。水的离子种类也可以降低对亚硝酸盐的毒害 ，
+较高的氯离子浓度（盐浓度）能够显著减少亚硝酸盐
+对鱼类的侵害。而溴化物的分子也能以竞争通道的
+方式，从而抑制亚硝根物质渗透到鱼鳃的上表层细
+胞。较好的氯化物分子与亚硝根离子比率可抑制亚
+硝酸盐进入血液 ，从而减少其“表面上”的毒性。一
+般而言，当亚硝酸盐含量在 39～436 mg/L 时，而氯离
+子含量大约为 10～190 mg/L 时，就可以减少亚硝酸
+盐的毒害 。此外，碳酸根化合物虽然具有一个类似
+于与溴化物发生反应的功能 ，但是因为碳酸根离子
+的分子量较大，而无法有效地与亚硝根化合物竞争。
+控制水体的 pH 也有助于减少亚硝酸盐的毒性，主要
+因为 pH 能够反应亚硝酸盐在水中的溶解状态，其分
+子结构以及与其他分子结构之间的相互作用也取决
+于 pH 而定。当 pH 低于 7 时，与亚硝酸根离子结合
+的 H+会增加，因此生成亚硝酸元素的总量也就会增
+加。亚硝酸分子更易于透过鱼鳃的上皮细胞 ，之后
+更顺畅地进入到血液中，且不会被任何分子所阻滞。
+而水体中高含氧量也会降低亚硝酸盐的毒性 ，这是
+因为亚硝酸盐会降低向血液中运送氧气的功能。已
+有研究证实，在水域中高亚硝酸盐浓度的前提下，鱼
+类对氧的需要量将远高于在水域中亚硝酸盐浓度低
+的情况。
+3 亚硝酸盐对鲆鲽类急性毒性影响
+水体中亚硝酸盐浓度过高是对水生动物是有毒
+害的，生存和致死浓度 50%（LC50）被认为是评估急
+性毒性的关键参数 [3]。溶解氧、氨、亚硝酸盐等水质
+变化可能引起生物应激 [4]。在大菱鲆（Scophthalmus
+maximus）中，亚硝酸盐的急性毒性已被报道，96 h 中
+位致死浓度（LC50）为 1.88 mmol/L，但在分子和生理
+水平上的后续影响未被描述 [5]。此外 ，海水中亚硝
+酸盐暴露水平高于 25 mg/L 则会影响褐牙鲆的抗氧
+化系统、神经递质和免疫反应 。亚硝酸盐暴露水平
+高于 25 mg/L 可以通过改变溶菌酶和 IgM 活性来改
+变抗氧化酶（SOD、CAT、GST 和 GSH）的活性，以及神
+-- 78
+
+===== PDF Page 3 =====
+
+经递质 AChE 的活性和免疫反应[6]。
+3.1 亚硝酸盐对鲆鲽类组织器官的影响
+亚硝酸盐不仅在血液中能积累 ，在鳃、肝脏、大
+脑和肌肉组织中也会发生生物积累。硬骨鱼的鳃是
+一种多功能器官 ，可以进行离子运输 、气体交换 、酸
+碱调节和废物排泄 。它是环境污染物的主要靶器
+官，被认为是鱼类吸收亚硝酸盐 、Cu 和 Zn 等污染物
+的主要部位[6-7]。因此，鱼鳃比其他器官更容易受到
+毒物的伤害 。高浓度的亚硝酸盐会导致鳃的肥大 、
+增生、上皮细胞坏死和渗透调节功能障碍。在鳃中，
+高浓度亚硝酸盐会引起氧化应激 ，导致抗氧化成分
+损失造成脂质过氧化 [7]。目前 ，国内外研究者在亚
+硝酸盐暴露水平升高时对鱼类 ，特别是海鱼鳃的分
+子效应的研究很少。
+3.2 亚硝酸盐对鲆鲽类应激反应的影响
+鱼的应激反应是由外部环境的改变或暴露于有
+毒物质引起的 ，应激指标用于检测这些毒性效应 [8]。
+高浓度的亚硝酸盐暴露会对鱼类造成相当大的应
+激 ，其 毒 性 表 现 为 生 理 变 化、组 织 损 伤 和 细 胞 损
+伤[9]。在各种应激指标中 ，葡萄糖浓度指标很重要 ，
+因为暴露于有毒物质的鱼类 ，其碳水化合物代谢的
+增加通常会导致葡萄糖浓度升高 [10]。水生动物对葡
+萄糖和糖原的利用是一种解毒机制，在应激条件下，
+葡萄糖浓度通常会增加。血浆皮质醇是鱼类体内主
+要的类固醇激素 ，皮质醇的分泌通常受到各种应激
+源的刺激 ，如暴露于有毒物质和环境变化 [11]。热休
+克蛋白（Heat shock proteins ，HSPs）是由各种应激源
+诱导的应激蛋白 ，在亚硝酸盐环境中作为可靠的应
+激指标。许多研究认为热休克蛋白与细胞保护功能
+密切相关 ，它们在细胞和组织中的调节是一种应激
+反应[12-13]。
+亚硝酸盐暴露通过引起氧自由基在体内积聚而
+诱发氧化应激。GST 是一种与肝脏解毒有关的重要
+酶。该蛋白催化涉及 GSH 的反应生成无毒或有毒
+的小 GSH 硫结合化合物 ，这些化合物与各种带正电
+的内源性或外源性物质反应 ，确保这些物质可以很
+容易地从胆汁或尿液中排出[14]。生物絮凝体和海水
+中亚硝酸盐暴露后 ，肝脏和鳃中的 GST 活性均显著
+升高，这可能是由于亚硝酸盐暴露引起的抗氧化反
+应，以防止氧化应激 [15]。暴露于亚硝酸盐的鳙鱼的
+GST 活性显著增加 。谷胱甘肽系统（谷胱甘肽和谷
+胱甘肽二硫化物）在控制细胞氧化还原状态和维持
+细胞正常生理功能方面具有关键作用 ；鱼在氧化应
+激下，GSH 对外界刺激的敏感度降低 [16]。亚硝酸盐
+暴露在生物絮团和海水中后 ，肝脏和鳃中的谷胱甘
+肽显著降低 ，有研究表明暴露于亚硝酸盐的鳙鱼肝
+脏中 GSH 的显著减少，GSH 的减少是由于 GSH 氧化
+为 GSSG，从而消除了 ROS，这一过程是作为氧化应
+激的防御机制 。此外，GSH 的还原与 GST 活性密切
+相关，因为 GST 通过结合亲电氧自由基催化 GSH 的
+还原[17]。鱼类暴露于亚硝酸盐会导致细胞内 ROS 和
+RNS 的生成显著增加 [18]。海水养殖中的褐牙鲆 ，在
+水体亚硝酸盐暴露后 ，显著改变了 SOD、CAT、GST
+和 GSH 等抗氧化反应酶的活性 ，这种反应可能通过
+刺激抗氧化防御系统而发生[19]。
+胆碱酯酶广泛存在于脊椎动物和无脊椎动物
+中，对乙酰胆碱酯酶活性的抑制被认为是一种可靠
+且精准的生物标志物 ，可用于评估暴露于毒物环境
+下鱼类的神经递质的毒性 [20]。在生物絮凝体和海
+水 中 饲 养 的 褐 牙 鲆（P. olivaceus）肝 脏 和 鳃 中 的
+AChE 活性被水中亚硝酸盐暴露显著抑制 [9]。暴露
+于高浓度亚硝酸盐的卡特拉魮（Catla catla） 、亚洲野
+鲮（rohu）和麦瑞加拉鲮（Cirrhinus mrigala）大脑和肝
+脏中的 AChE 活性显著降低 [17]。进一步表明了暴露
+于亚硝酸盐的亚洲野鲮的大脑 AChE 活性显著降
+低。这种 AChE 活性的抑制是由于亚硝酸盐暴露应
+激引起的突触区域胆碱含量的增加 ，从而影响神经
+传递并引起神经毒性。
+亚硝酸盐暴露可诱发渗透调节毒性作用 ，如低
+钠血症、低氯血症 、氯摄取抑制和鳃氯细胞衰竭 ，这
+些都是应激源，导致应激反应[21]。例如，血红蛋白转
+化为高铁血红蛋白（亚硝酸盐毒性的主要机制 ） ，这
+是一个高应激因子，因为它会诱导组织缺氧，而亚硝
+酸盐暴露会导致应激指标显著增加 [22]。在这些胁迫
+指标中，血浆葡萄糖是评价胁迫的关键，因为该参数
+通 常 是 通 过 环 境 胁 迫 诱 导 的 糖 异 生 作 用 而 升 高
+葛伟宏等：亚硝酸盐对鲆鲽类急性毒性影响研究进展
+-- 79
+
+===== PDF Page 4 =====
+
+安徽农学通报 2023 年 17 期动物科学
+的[23]。在海水中的褐牙鲆的血浆葡萄糖浓度因水中
+亚硝酸盐的暴露而显著升高[24]。Roques 等[25]发现暴
+露于亚硝酸盐的尖齿胡鲶（Claris gariepinus）的血糖
+浓度显著升高 ，这是由于密集的糖原分解和葡萄糖
+合成的升高 。压力刺激儿茶酚胺分泌 ，反应增加糖
+原分解，从而升高血糖浓度[26]。此外，还报道了亚硝
+酸盐暴露导致大菱鲆幼鱼血糖浓度显著升高。皮质
+醇是鱼类的主要应激激素 ，受下丘脑-垂体-肾间轴
+（HPI）调节 ，在代谢中起重要的调节作用 。皮质醇
+被认为是各种应激反应的标志 ，暴露于亚硝酸盐
+96 h 的露斯塔野鲮（Labeo rohita）的血清皮质醇显著
+增加。以及暴露于亚硝酸盐导致大菱鲆幼鱼血浆皮
+质醇浓度显著增加 [7]。在鱼类中 ，应激诱导的血浆
+皮质醇或皮质类固醇的增加会刺激淋巴器官的淋巴
+细胞减少 ，应激诱导的血浆皮质醇增加对先天非特
+异性免疫防御机制的影响已得到证实 [27]。有研究表
+明，在海水中褐牙鲆血浆皮质醇浓度因亚硝酸盐浓
+度升高而显著升高 ，这可能是由刺激下丘脑垂体肾
+间轴（HPI）引起的一般应激反应[24]。
+众所周知 ，暴露于有机毒物和重金属的鱼类通
+过热休克蛋白控制应激反应 ，这与细胞保护功能有
+关，可以预防和修复蛋白质损伤 。热休克蛋白在鱼
+的细胞和组织中被调节 ，作为亚硝酸盐暴露的应激
+反应[12]。HSP70 因其对细胞凋亡的保护作用而被广
+泛研究[13]。许多研究表明暴露于亚硝酸盐的各种鱼
+类的 HSP70 显著增加，亚硝酸盐暴露引起鳃、肝脏和
+肾脏等组织损伤[28]。亚硝酸盐暴露也显著提高了生
+物 絮 凝 体 和 海 水 中 褐 牙 鲆 肝 脏 和 鳃 中HSP70 的
+浓度[24]。
+3.3 亚硝酸盐对鲆鲽类生理功能的影响
+亚硝酸盐通常对水生生物有毒 ，并破坏一些生
+理功能 。血液参数已用于评估鱼类的毒性作用 [29]。
+亚硝酸盐暴露通过将血红蛋白转化为高铁血红蛋白
+影响鱼类血液生理 ，引起内源性一氧化氮产生等各
+种生理障碍 ，如炎症、离子失调 、内分泌紊乱和排泄
+过程干扰等现象 [21，25，30]。此外，亚硝酸盐暴露显著
+降低了在海水中饲养的褐牙鲆的血红蛋白和红细胞
+压积的血液学参数 [24]。Svobodova 等[31] 报道了鲤鱼
+（Cyprinus carpio L.）暴露于亚硝酸盐后血红蛋白的
+显著降低 。Avilez 等[27]也报道了暴露于亚硝酸盐的
+石脂鲤（Brycon cephalus）的血红蛋白和红细胞压积
+显著降低 。亚硝酸盐暴露导致溶血性贫血 ，由于
+NADH 高铁血红蛋白还原酶降低了高铁血红蛋白的
+含量，增加了红细胞（RBCs）的能量需求 ，从而减少
+了 红 细 胞 在 脾 脏 和 肾 脏 代 谢 之 前 的 循 环 时 间。
+Costao 等[32] 进 一 步 研 究 点 鳍 红 眼 脂 鲤（Colossoma
+macropomum）暴露于亚硝酸盐时红细胞压积和血红
+蛋白的显著降低。通过血红蛋白转化为高铁血红蛋
+白而减少血红蛋白是暴露于亚硝酸盐的鱼类的主要
+毒性作用，当这些鱼暴露于水中亚硝酸盐时，观察到
+灰鳍鲷（Sebastes inermis）的血红蛋白显著降低 。类
+似的，Roques 等[25]发现暴露于亚硝酸盐的尖齿胡鲶
+（Clarias gariepinus）的血红蛋白也显著降低。
+有机血浆中的胆固醇成分是细胞膜结构中的重
+要物质，也是所有类固醇激素的前体 。毒性诱导的
+氧化应激通常会导致高胆固醇血症 。然而，相关研
+究认为亚硝酸盐会减少鱼类体内类固醇激素的合
+成，这可能与亚硝酸盐向 NO+的转变有关[30-33]。Das
+等[34]认为，在接触毒物的情况下，血浆蛋白浓度可能
+会因蛋白质分解代谢的增加而降低 ，以维持体内平
+衡，将血液中的结构蛋白转化为能量 。Kim 等[24]的
+试验证明，海水养殖中的褐牙鲆，血浆胆固醇浓度因
+亚硝酸盐暴露而显著降低 ，这可能抑制了类固醇激
+素的合成，对褐牙鲆血浆总蛋白浓度无显著影响，所
+以亚硝酸盐暴露不影响褐牙鲆蛋白质分解代谢。
+酶促血浆中的 GOT 和 GPT 已被广泛作为暴露
+于有毒环境所引起的肝损伤的指标 [35]。海水养殖的
+褐牙鲆血浆中 GOT 和 GPT 浓度因水中亚硝酸盐浓
+度升高而显著升高 ，这可能是由于氮代谢紊乱引起
+的肝脏损伤所致 。Hyun 等[36]研究了暴露于亚硝酸
+盐后，欧洲鳗鲡（Anguilla Anguilla）的 GOT 和 GPT 显
+著增加，并伴有肝坏死现象。以上表明，亚硝酸盐的
+暴露会影响海水养殖的鱼类的生产效率。
+3.4 亚硝酸盐对鲆鲽类免疫应答的影响
+环境变化往往会对鱼类造成压力 ，导致免疫力
+下降[37]。硬骨鱼具有各种重要的防御分子 ，如溶菌
+-- 80
+
+===== PDF Page 5 =====
+
+酶、补体和 IgM，它们参与保护机体 ，使其免受潜在
+有害条件的侵害 [38]。LYS 是一种阳离子酶 ，在防止
+鱼类感染革兰氏阳性细菌和革兰氏阴性细菌方面起
+着关键作用[39]。有研究表明亚硝酸盐暴露导致露斯
+塔野鲮的 LYS 活性降低 [40]。同时，LYS 基因在鳃组
+织中的表达也发生了类似的变化 [41]。C3 和 C4 是经
+典途径和凝集素途径的关键成分 ，负责各种免疫效
+应功能[42]。然而，补体的持续激活可能导致对宿主
+的不良反应和免疫抑制 [43]。研究表明 ，环境污染物
+导致鱼类 C3 和 C4 基因或蛋白质上调 [44]。鱼类有四
+类免疫球蛋白，它们是体液免疫系统的组成部分，包
+括 IgM、IgD、IgT 和 IgZ，由 B 淋巴细胞分泌 。在这些
+免疫球蛋白中 ，IgM 在鱼类的适应性免疫中具有关
+键功能 ，是评估鱼类免疫毒性的关键因素 [45]。在鱼
+类中，一些研究报告了环境污染物 ，如硫酸铜 、氨和
+二氧化碳 ，抑制了 IgM 蛋白或 mRNA 水平[46-47]。这
+些结果表明 ，亚硝酸盐引起了大菱鲆的免疫毒性和
+体液免疫抑制。
+在 鱼 类 中，2 个 主 要 的HSP 家 族 是 HSP70 和
+HSP90，它们被包括化学应激 、热应激和拥挤应激的
+各 种 应 激 源 诱 导，并 参 与 免 疫 反 应[48-49]。鱼 体 内
+HSP70 和 HSP90 水平的提高反映了蛋白质损伤或对
+后续应激耐受性的增强 [50]。Jia 等[7，51]的研究表明 ，
+鳃中 HSP70 和 HSP90 基因的表达量随着亚硝酸盐浓
+度和暴露时间的增加而增加 。这一结果与黄锡鲷
+（Sparus sarba）和团头鲂（Megalobrama amblycephala
+Yih）的研究一致。
+鱼体内 ROS 的大量产生会影响免疫力 ，并改变
+细胞结构 ，如脂质、膜、蛋白质和核酸 [52]。鱼类的免
+疫系统对环境压力很敏感 ，免疫系统的变化被广泛
+认为是压力源的可靠指标 。Miao[53]提示暴露于亚硝
+酸盐影响免疫反应，导致免疫抑制和免疫功能障碍。
+进一步表明毒性环境可影响水生动物的免疫反应 。
+在鱼类体内的各种防御分子中 ，溶菌酶在保护鱼类
+免受细菌感染方面起着至关重要的作用 。然而，亚
+硝酸盐暴露可引起溶菌酶活性的增加。海水养殖的
+褐牙鲆暴露于亚硝酸盐后血浆溶菌酶活性显著提
+高，这可能是由免疫系统刺激引起的。因此，在亚硝
+酸盐的环境胁迫下，鱼体内溶菌酶活性显著增加。
+3.5 亚硝酸盐对鲆鲽类细胞凋亡的影响
+一般来说 ，细胞外刺激 ，如生物、化学或物理因
+素，通过信号转导途径转导为细胞内反应，导致基因
+表达的变化 [54]。亚硝酸盐不仅引起氧化损伤 ，还可
+能引发细胞凋亡[55]。细胞凋亡是一种高度组织化的
+细胞过程 ，伴随着大量细胞内蛋白酶和内切酶的激
+活。凋亡途径主要分为 2 类：死亡受体介导的细胞
+凋亡途径和线粒体介导的细胞凋亡途径。内在和外
+在终点的共同事件是一组半胱氨酸蛋白酶 （Caspas⁃
+es）的激活[56]。硬骨鱼的鳃是排泄 、渗透调节和呼吸
+的多功能器官 ，与溶解毒物直接接触的面积较大 。
+因此，鳃特别容易受到毒物的伤害 。亚硝酸盐暴露
+会导致鳃肥大、增生、上皮细胞坏死和渗透调节功能
+障碍。在水生动物中 ，亚硝酸盐暴露也促进细胞凋
+亡。Sun 等[50]报道亚硝酸盐暴露诱导凋亡相关基因
+（Caspase-8 和 Caspase-9）的转录 ，促进了斑头巨斑
+鱼幼鱼鳃细胞的凋亡 。同样，在凡纳滨对虾（Litope⁃
+naeus vannamei） 、斑节对虾（Penaeus monodon）和罗
+氏沼虾（Macrobrachium rosenbergii）中也观察到亚硝
+酸盐诱导的血细胞凋亡 [57-59]。然而，亚硝酸盐对海
+洋鱼类鳃细胞凋亡相关基因表达的影响的研究资料
+非常有限。
+Caspases 是半胱氨酸蛋白酶 ，在细胞对不同刺
+激的凋亡反应中起着重要作用。许多研究表明亚硝
+酸盐可以通过 Caspase 依赖通路诱导细胞凋亡 [59]。
+Jia[7]发现亚硝酸盐胁迫下大菱鲆鳃中 Caspases-3、-7
+和-9 的 mRNA 水平升高。基于上述结果 ，推测亚硝
+酸盐暴露通过激活大菱鲆的鳃中的启动子 Caspase
+（Caspase-9）和效应子 Caspase-3 和-7 来诱导细胞
+凋亡。
+此外，亚硝酸盐暴露引起了凋亡相关基因的转
+录上调 ，表明 Caspase 依赖通路的激活（图 1）[7]。另
+外，亚硝酸盐暴露造成鳃细胞的凋亡与接触时间和
+浓度呈正相关。由于 mRNA 水平不一定能反映蛋白
+质水平和活性 ，亚硝酸盐诱导的细胞凋亡在今后的
+研究中需要在蛋白质水平上进一步评价 。在血液
+中，亚硝酸盐暴露改变了离子稳态 ，有助于 metHb 的
+葛伟宏等：亚硝酸盐对鲆鲽类急性毒性影响研究进展
+-- 81
+
+===== PDF Page 6 =====
+
+安徽农学通报 2023 年 17 期动物科学
+产生，从而导致应激反应和皮质醇、葡萄糖和热休克
+蛋白 70 水平的升高 。亚硝酸盐暴露引起鳃的氧化
+应激，引起脂质过氧化和抗氧化剂的损失。此外，亚
+硝酸盐诱导的氧化应激或 NO 可能激活 MAPK/JUK
+信 号 通 路，增 加 P53 水 平，触 发 Caspase 级 联 促 进
+凋亡[7]。
+图 1 亚硝酸盐诱导大菱鲆毒性模型
+4 研究与展望
+随着养殖标准的日益提升以及养殖密度的日益
+增加，水域的养殖容量已到达甚至超过饱和水平，导
+致水域的生化状态日益下降，水域的氨氮含量、亚硝
+酸盐、硫化物等有毒 、有害物质不断增加 ，养殖生物
+容易患病或者中毒致死，带来很大的风险。因此，对
+于亚硝酸盐对养殖生物的毒性危害问题的研究 ，必
+须从基础理论上入手，寻找多元化的解决方法。
+一是选择一些同科（属）的养殖生物在同一试验
+环境下开展试验。例如：可以选择生活在同一水层，
+相同科（属）且规格一致的鱼开展毒性试验 ，所得结
+果就有很大参考性 。二是选择目前常见的混养品
+种，某种鱼和某种虾在同一试验环境下开展试验 。
+目前，有关亚硝酸盐对单胞藻 、大型藻类 、海胆和海
+参等的试验还较少。单胞藻作为重要的海洋初级生
+产力，是水产动物的天然饵料，但随着市场经济的日
+益发达，工、农废物以及人类生活废弃物对海洋的污
+染，导致了沿海地区赤潮频繁 、内陆海洋水华不断 ，
+亚硝酸盐作为单胞藻的氮来源 ，是引起这些问题的
+主要因素之一 ，有待进一步深入研究 。三是养殖技
+术方面 ，生物絮凝技术（BFT）是一种将环境污染降
+到最低的创新方法 ，因为它不涉及水的交换 。BFT
+能使水中的有益微生物将氨氮和亚硝酸盐转化为硝
+酸盐。生物絮凝体中的微生物有助于水产养殖鱼类
+的免疫功能和生理活性的提高 ，促进生长 。开发利
+用 BFT 养殖鲆鲽类，可以提高其育种水平，所以需要
+对生物絮团养殖环境中各种物质的耐受性标准进行
+更多的研究。
+水产养殖业在中国以及全球都是主要的食物供
+应行业之一 ，做好水产养殖的研究工作有利于推动
+其科学、健康、长期稳定的增长 ，对保证全国食品供
+应、推动社会主义市场经济建设、改善从业者收入水
+平以及提高人们生活质量等具有很大意义。
+参考文献
+[1] 张宁，齐鲁，李秀梅 . 鲆鲽类生态养殖中全封闭工厂化
+循环水系统[J]. 养殖与饲料，2022，21（4） ：41-42.
+[2] 张霞霞，李世森，胡艺珂，等 . 亚硝酸盐对水产动物毒性
+的影响[J]. 安徽农业科学，2014，42（5） ：1398-1400.
+[3] ATWOOD H L ，FONTENOT Q C ，TOMASSO J R ，et al .
+Toxicity of nitrite to Nile Tilapia ：effect of fish size and en ⁃
+vironmental chloride [J]. North American journal of aqua ⁃
+culture，2001，63（1） ：49-51.
+[4] 宋协法，陈义明，彭磊，等 . 溶解氧、非离子氨和亚硝酸
+氮对大菱鲆幼鱼生长代谢的影响研究[J]. 渔业现代化，
+2012，39（6） ：33-39.
+[5] 曲克明，徐勇，马绍赛，等 . 不同溶解氧条件下亚硝酸盐
+和非离子氨对大菱鲆的急性毒性效应 [J]. 海洋水产研
+究，2007，28（4） ：83-88.
+[6] KIM J H ，KANG J C . The immune responses and expres ⁃
+sion of metallothionein（MT）gene and heat shock protein
+70（HSP 70）in juvenile rockfish ，Sebastes schlegelii ，ex⁃
+posed to waterborne arsenic （As3+ ）[J]. Environmental
+toxicology and pharmacology ，2016（47） ：136-141.
+[7] JIA R ，HAN C ，LEI J L ，et al . Effects of nitrite exposure
+on haematological parameters ，oxidative stress and apopto ⁃
+sis in juvenile turbot（Scophthalmus maximus）[J]. Aquatic
+toxicology，2015（169） ：1-9.
+[8] KIM J H ，KANG J C . Toxic effects on bioaccumulation
+and hematological parameters of juvenile rockfish Se⁃
+bastes schlegelii exposed to dietary lead（Pb）and ascorbic
+acid[J]. Chemosphere，2017（176） ：131-140.
+[9] DAS P C ，AYYAPPAN S ，DAS B K ，et al . Nitrite toxicity
+in Indian major carps ：Sublethal effect on selected en ⁃
+-- 82
+
+===== PDF Page 7 =====
+
+zymes in fingerlings of Catla catla ，Labeo rohita and Cir⁃
+rhinus mrigala [J]. Comparative biochemistry and physiol ⁃
+ogy part C ：toxicology & pharmacology ，2004，138（1） ：
+3-10.
+[10] KIM J H ，KANG J C . The lead accumulation and hemato ⁃
+logical findings in juvenile rock fish Sebastes schlegelii
+exposed to the dietary lead （II）concentrations[J]. Eco⁃
+toxicology and environmental safety，2015（115） ：33-39.
+[11] KIM J H ，KANG J C . The immune responses in juvenile
+rockfish，Sebastes schlegelii for the stress by the exposure
+to the dietary lead （II）[J]. Environmental toxicology and
+pharmacology，2016（46） ：211-216.
+[12] BASU N ，TODGHAM A E ，ACKERMAN P A ，et al .
+Heat shock protein genes and their functional signifi ⁃
+cance in fish [J]. Gene，2002，295（2） ：173-183.
+[13] DEANE E E ，ZHOU L R ，WOO N Y S . Cortisol can be
+pro- or anti-apoptotic in sea bream cells ：Potential role
+of HSP 70 induction for cytoprotection [J]. Molecular and
+cellular endocrinology，2006，259（1-2） ：57-64.
+[14] LIN Y，MIAO L H ，PAN W J ，et al. Effect of nitrite expo ⁃
+sure on the antioxidant enzymes and glutathione system
+in the liver of bighead carp ，Aristichthys nobilis [J]. Fish
+& shellfish immunology ，2018（76） ：126-132.
+[15] HAYES J D，PULFORD D J. The glut athione S-transferase
+supergene family ：regulation of GST and the contribution
+of the lsoenzymes to cancer chemoprotection and drug re ⁃
+sistance part II [J]. Critical reviews in biochemistry and
+molecular biology，1995，30（6） ：521-600.
+[16] KIM J H ，KANG J C . Oxidative stress，neurotoxicity，and
+non-specific immune responses in juvenile red sea
+bream，Pagrus major ，exposed to different waterborne se ⁃
+lenium concentrations [J]. Chemosphere，2015（135）：
+46-52.
+[17] CIJI A，SAHU N P ，PAL A K ，et al. Alterations in serum
+electrolytes，antioxidative enzymes and haematological
+parameters of Labeo rohita on short-term exposure to
+sublethal dose of nitrite [J]. Fish physiology and biochem ⁃
+istry，2012，38（5） ：1355-1365.
+[18] JENSEN F B ，HANSEN M N . Differential uptake and
+metabolism of nitrite in normoxic and hypoxic goldfish
+[J]. Aquatic toxicology，2011，101（2） ：318-325.
+[19] KIM J H ，KIM S K ，HUR Y B . Toxic effects of water ⁃
+borne nitrite exposure on antioxidant responses ，acetyl⁃
+cholinesterase inhibition ，and immune responses in olive
+flounders，Paralichthys olivaceus ，reared in bio-floc and
+seawater[J]. Fish & shellfish immunology ，2020（97） ：
+581-586.
+[20] DE LA TORRE F R ，FERRARI L ，SALIBIÁN A . Fresh⁃
+water pollution biomarker ：response of brain acetylcho ⁃
+linesterase activity in two fish species [J]. Comparative
+biochemistry and physiology part C ：toxicology & phar ⁃
+macology，2002，131（3） ：271-280.
+[21] AVILEZ I M ，ALTRAN A E ，AGUIAR L H ，et al. Hema⁃
+tological responses of the Neotropical teleost matrinxã
+（Brycon cephalus）to environmental nitrite [J]. Compara⁃
+tive biochemistry and physiology part C ：toxicology &
+pharmacology，2004，139（1-3） ：135-139.
+[22] FEI G H ，GUO C H ，SUN H S ，et al . Chronic hypoxia
+stress-induced differential modulation of heat-shock
+protein 70 and presynaptic proteins [J]. Journal of neuro ⁃
+chemistry，2007，100（1） ：50-61.
+[23] SARAVANAN M ，PRABHU KUMAR K ，RAMESH M .
+Haematological and biochemical responses of freshwater
+teleost fish Cyprinus carpio （Actinopterygii：Cyprini⁃
+formes）during acute and chronic sublethal exposure to
+lindane[J]. Pesticide biochemistry and physiology ，2011，
+100（3） ：206-211.
+[24] KIM J H ，KIM J Y ，LIM L J ，et al . Effects of waterborne
+nitrite on hematological parameters and stress indicators
+in olive flounders ，Paralichthys olivaceus ，raised in bio-
+floc and seawater [J]. Chemosphere，2018（209） ：28-34.
+[25] ROQUES J A C ，SCHRAM E ，SPANINGS T ，et al . The
+impact of elevated water nitrite concentration on physiol ⁃
+ogy，growth and feed intake of African catfish Clarias
+gariepinus（Burchell 1822）[J]. Aquaculture research ，
+2015，46（6） ：1384-1395.
+[26] LUZIO A ， MONTEIRO S M ， FONTAÍNHAS-
+FERNANDES A A ，et al . Copper induced upregulation
+of apoptosis related genes in zebrafish （Danio rerio）gill
+[J]. Aquatic toxicology，2013（128-129） ：183-189.
+[27] MONDAL S ，RAI U . Dose and time-related in vitro ef ⁃
+fects of glucocorticoid on phagocytosis and nitrite re ⁃
+lease by splenic macrophages of wall lizard Hemidacty⁃
+lus flaviviridis [J]. Comparative biochemistry and physiol ⁃
+ogy part C ：toxicology & pharmacology ，2002，132（4） ：
+461-470.
+[28] JENSEN F B ，GERBER L ，HANSEN M N ，et al . Meta⁃
+bolic fates and effects of nitrite in brown trout under nor ⁃
+葛伟宏等：亚硝酸盐对鲆鲽类急性毒性影响研究进展
+-- 83
+
+===== PDF Page 8 =====
+
+安徽农学通报 2023 年 17 期动物科学
+moxic and hypoxic conditions ：blood and tissue nitrite
+metabolism and interactions with branchial NOS ，Na+/
+K+-ATPase and hsp 70 expression[J]. The journal of ex ⁃
+perimental biology，2015，218（13） ：2015-2022.
+[29] 魏君冉 . 工厂化养殖中亚硝酸盐暴露及恢复对鳜鱼生
+长、代谢和免疫的影响[D]. 武汉：华中农业大学，2021.
+[30] JENSEN F B . Nitrite disrupts multiple physiological
+functions in aquatic animals [J]. Comparative biochemis ⁃
+try and physiology part A ，molecular & integrative physi ⁃
+ology，2003，135（1） ：9-24.
+[31] SVOBODOVA Z ，MACHOVA J ，DRASTICHOVA J ，et
+al. Haematological and biochemical profiles of carp
+blood following nitrite exposure at different concentra ⁃
+tions of chloride[J]. Aquaculture research，2005，36（12） ：
+1177-1184.
+[32] FERREIRA DA COSTA O T ，DOS SANTOS FER REIRA
+D J ，PRESTI MENDONÇA F L ，et al . Susceptibility of
+the Amazonian fish ，Colossoma macropomum（Serrasal⁃
+minae） ，to short-term exposure to nitrite [J]. Aquacul⁃
+ture，2004，232（1-4） ：627-636.
+[33] BEN KHALED H ，GHLISSI Z，CHTOUROU Y，et al. Ef⁃
+fect of protein hydrolysates from sardinelle （Sardinella
+aurita）on the oxidative status and blood lipid profile of
+cholesterol-fed rats [J]. Food research international ，
+2012，45（1） ：60-68.
+[34] DAS P C ，AYYAPPAN S ，JENA J K ，et al . Nitrite toxic ⁃
+ity in Cirrhinus mrigala（Ham.） ：Acute toxicity and sub-
+lethal effect on selected haematological parameters [J].
+Aquaculture，2004，235（1-4） ：633-644.
+[35] 刘书龙，王传宝，陆艾红 . 水质污染对淡水鲳胚胎发育
+的影响及处理方法[J]. 淡水渔业，1996，26（4） ：26-27.
+[36] JO S H ，KIM H Y . Changes in hematological responses
+and antioxidative enzyme activities of Japanese eel An⁃
+guilla japonica exposed to elevated ambient nitrite [J].
+Korean journal of fisheries and aquatic sciences ，2014，
+47（6） ：860-868.
+[37] TORT L. Stress and immune modulation in fish [J]. Devel⁃
+opmental & comparative immunology ，2011，35（12） ：
+1366-1375.
+[38] 王艺萌 . 鲤鱼（Cyprinus carpio）免疫球蛋白 IgD 基因克
+隆及其粘膜免疫功能的初步研究 [D]. 济南：山东师范
+大学，2022.
+[39] SAURABH S ，SAHOO P K . Lysozyme：an important de ⁃
+fence molecule of fish innate immune system [J]. Aqua⁃
+culture research，2008，39（3） ：223-239.
+[40] 魏君冉 . 工厂化养殖中亚硝酸盐暴露及恢复对鳜鱼生
+长、代谢和免疫的影响[D]. 武汉：华中农业大学，2021.
+[41] JIA R ，LIU B L ，HAN C ，et al . The physiological perfor ⁃
+mance and immune response of juvenile turbot （Scoph⁃
+thalmus maximus ） to nitrite exposure [J]. Comparative
+biochemistry and physiology part C ：toxicology & phar ⁃
+macology，2016（181-182） ：40-46.
+[42] HOLLAND M C H，LAMBRIS J D. The complement system
+in teleosts[J]. Fish & shellfish immunology ，2002，12（5） ：
+399-420.
+[43] PEAKMAN M ，SENALDI G ，VERGANI D . Review：as⁃
+sessment of complement activation in clinical immunol ⁃
+ogy laboratories：time for reappraisal ?[J]. Journal of clini ⁃
+cal pathology，1989，42（10） ：1018-1025.
+[44] MA J G ，LI X Y . Transcription alteration of immunologic
+parameters and histopathological damage in common
+carp（Cyprinus carpio L.）caused by paraquat [J]. Journal
+of biochemical and molecular toxicology ，2015，29（1） ：
+21-28.
+[45] WATTS M ，MUNDAY B L ，BURKE C M . Immune re ⁃
+sponses of teleost fish [J]. Australian veterinary journal ，
+2001，79（8） ：570-574.
+[46] CARBALLO M ，TORROBA M ，MUOZ M J ，et al . Effect
+of copper and cyanide on some immunological param ⁃
+eters and stress in rainbow trout （Oncorhynchus mykiss）
+[J]. Fish & shellfish immunology ，1992，2（2） ：121-129.
+[47] ZHANG C N ，LI X F ，TIAN H Y ，et al . Effects of fruc ⁃
+tooligosaccharide on immune response ，antioxidant capa⁃
+bility and HSP 70 and HSP 90 expressions of blunt snout
+bream（Megalobrama amblycephala）under high ammo ⁃
+nia stress [J]. Fish physiology and biochemistry ，2015，41
+（1） ：203-217.
+[48] Kim J H ，Dahms H U ，Han K N . Biomonitoring of the
+river pufferfish ，Takifugu obscurus in aquaculture at dif ⁃
+ferent rearing densities using stress-related genes [J].
+Aquaculture research，2013，44（12） ：1835-1846.
+[49] VIANT M R ，WERNER I，ROSENBLUM E S ，et al. Cor⁃
+relation between heat-shock protein induction and re ⁃
+duced metabolic condition in juvenile steelhead trout
+（Oncorhynchus mykiss）chronically exposed to elevated
+temperature[J]. Fish physiology and biochemistry ，2003，
+29（2） ：159-171.
+[50] SUN S M ，ZHU J ，GE X P ，et al . Cloning and expression
+-- 84
+
+===== PDF Page 9 =====
+
+analysis of a heat shock protein 90 β isoform gene from
+the gills of Wuchang bream（Megalobrama amblycephala
+Yih）subjected to nitrite stress [J]. Genetics and molecu ⁃
+lar research：GMR，2015，14（2） ：3036-3051.
+[51] WANG L ，GALLAGHER E P . Role of Nrf 2 antioxidant
+defense in mitigating cadmium-induced oxidative stress
+in the olfactory system of zebrafish [J]. Toxicology and ap ⁃
+plied pharmacology，2013，266（2） ：177-186.
+[52] JIANG W D ，HU K ，LIU Y ，et al . Dietary myo-inositol
+modulates immunity through antioxidant activity and the
+Nrf2 and E 2F4/cyclin signalling factors in the head kid ⁃
+ney and spleen following infection of juvenile fish with
+Aeromonas hydrophila [J]. Fish & shellfish immunology ，
+2016（49） ：374-386.
+[53] MIAO L H ，LIN Y ，PAN W J ，et al . Comparative tran ⁃
+scriptome analysis reveals the gene expression profiling
+in bighead carp （Aristichthys nobilis ） in response to
+acute nitrite toxicity [J]. Fish & shellfish immunology ，
+2018（79） ：244-255.
+[54] CHANG L F ，KARIN M. Mammalian MAP kinase signal ⁃
+ling cascades[J]. Nature，2001，410（6824） ：37-40.
+[55] SIMON H U ，HAJ-YEHIA A ，LEVI-SCHAFFER F .
+Role of reactive oxygen species （ROS）in apoptosis in ⁃
+duction[J]. Apoptosis，2000，5（5） ：415-418.
+[56] DOS SANTOS N M S ，DO VALE A ，REIS M I R ，et al .
+Fish and apoptosis ：molecules and pathways [J]. Current
+pharmaceutical design，2008，14（2） ：148-169.
+[57] XIAN J N ，WANG A L ，CHEN X D ，et al. Cytotoxicity of
+nitrite on haemocytes of the tiger shrimp ，Penaeus mon ⁃
+odon，using flow cytometric analysis [J]. Aquaculture，
+2011，317（1-4） ：240-244.
+[58] ZHANG Y F ，YE C X ，WANG A L ，et al . Isolated and
+combined exposure to ammonia and nitrite in giant fresh ⁃
+water pawn（Macrobrachium rosenbergii） ：effects on the
+oxidative stress，antioxidant enzymatic activities and apop⁃
+tosis in haemocytes [J]. Ecotoxicology，2015，24（7/8） ：
+1601-1610.
+[59] AL-GAYYAR M M H ，AL YOUSSEF A ，SHERIF I O ，et
+al. Protective effects of arjunolic acid against cardiac tox ⁃
+icity induced by oral sodium nitrite ：effects on cytokine
+balance and apoptosis [J]. Life sciences，2014，111（1/2） ：
+18-26.
+（责编：马世堂）
+葛伟宏等：亚硝酸盐对鲆鲽类急性毒性影响研究进展
+-- 85
